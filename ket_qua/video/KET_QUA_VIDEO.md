@@ -1,6 +1,31 @@
-# Camera-origin và P3P trên 10 khung video t3d6 / t4d6 (03/12/2026)
+# Camera-origin và P3P trên 10 khung video t3d6 / t4d6 (03/12/2026, thêm Pi 5 ngày 09/12/2026)
 
 Phương pháp chỉ dùng ảnh và mạng AI; không dùng cảm biến của điện thoại.
+
+
+## Cập nhật 09/12/2026: chạy trên Raspberry Pi 5
+
+- Chạy đúng gói này (bản GitHub, commit `295ebea`) trên Raspberry Pi 5 RAM 4 GB, Python 3.12 / PyTorch 2.8.0+cpu, cùng checkpoint INT8 (SHA-256 `f37ceb06…2259`) và cùng đầu vào f = 1699 px.
+- Lệnh: `python chay_camera_origin.py --outputs ket_qua_moi/video_pi5 --configs du_lieu/video_t3d6_t4d6/solver_inputs/*.json`. Chấm điểm bằng `tools/danh_gia_video.py`.
+- Kết quả: `camera_origin_f1699_pi5_predictions_frozen_before_evaluation.json`, `danh_gia_f1699_pi5.json`, log `chay_pi5_20261209.log`.
+
+| Khung | CO ngang Pi 5 | CO Up Pi 5 | CO ngang laptop | Lệch Pi–laptop (ngang) |
+|---|---:|---:|---:|---:|
+| t3d6 khung 1 | 3,25 | 13,44 | 3,24 | 0,01 |
+| t3d6 khung 2 | 16,01 | 8,07 | 16,27 | 0,27 |
+| t3d6 khung 3 | 1,65 | 12,04 | 1,46 | 0,20 |
+| t3d6 khung 4 | 4,95 | 11,76 | 5,15 | 0,20 |
+| t3d6 khung 5 | 5,63 | 11,42 | 5,65 | 0,02 |
+| t4d6 khung 1 | 1,40 | 18,01 | 1,32 | 0,08 |
+| t4d6 khung 2 | 7,96 | 14,58 | 7,70 | 0,27 |
+| t4d6 khung 3 | 0,52 | 18,51 | 0,73 | 0,23 |
+| t4d6 khung 4 | 5,70 | 17,26 | 6,37 | 0,67 |
+| t4d6 khung 5 | 1,55 | 17,70 | 1,97 | 0,43 |
+| **TB 10 khung** | **4,86** (TV 4,10) | |dU| TB 1,40 | **4,99** (TV 4,20) | 0,24 |
+
+- 10/10 khung được chấp nhận trên Pi. Theo từng video: t3d6 6,30 m, t4d6 3,43 m. P3P không đổi (8,66 m).
+- Pi và laptop lệch nhau trung bình 0,24 m, lớn nhất 0,67 m, trong khoảng đã thấy ở 120 bộ (trung vị 0,06 m, lớn nhất 1,10 m); nguyên nhân là kernel INT8/attention trên Pi khác laptop.
+- Thời gian trên Pi: 2,9–4,8 s/khung khi chạy liên tiếp (trung bình 3,9 s, không tính khung đầu 10,1 s có khởi động); tổng 74 s gồm cả nạp model.
 
 
 ## Cập nhật: tiêu cự hiệu chuẩn bằng bàn cờ, f = 1699 px

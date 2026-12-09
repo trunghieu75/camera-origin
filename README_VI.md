@@ -151,7 +151,7 @@ python chay_camera_origin.py --outputs ket_qua_moi/video --configs du_lieu/video
 python tools/danh_gia_video.py ket_qua_moi/video/predictions_frozen_before_evaluation.json danh_gia_video.json
 ```
 
-Kết quả (sai số ngang TB 10 khung): Camera-origin 4,99 m (trung vị 4,20 m), P3P 8,66 m. Phương pháp chỉ dùng ảnh và mạng AI, không dùng cảm biến hay thiết bị ngoài. Ở 5/10 khung camera chúi 15–23° nên hướng đứng đo từ ảnh bị từ chối; đây là giới hạn hiện tại. Chi tiết: `ket_qua/video/KET_QUA_VIDEO.md`.
+Kết quả (sai số ngang TB 10 khung): Camera-origin 4,86 m trên Pi 5 (trung vị 4,10 m) và 4,99 m trên laptop (trung vị 4,20 m), P3P 8,66 m. Kết quả laptop: `camera_origin_f1699_predictions_frozen_before_evaluation.json`; Pi 5: `camera_origin_f1699_pi5_predictions_frozen_before_evaluation.json` (đánh giá: `danh_gia_f1699.json`, `danh_gia_f1699_pi5.json`). Phương pháp chỉ dùng ảnh và mạng AI, không dùng cảm biến hay thiết bị ngoài. Ở 5/10 khung camera chúi 15–23° nên hướng đứng đo từ ảnh bị từ chối; đây là giới hạn hiện tại. Chi tiết: `ket_qua/video/KET_QUA_VIDEO.md`.
 
 ## Kernel trên laptop (Windows)
 
@@ -191,7 +191,8 @@ Kiểm tra ngày 30/11/2026. "Giống từng bit" nghĩa là vị trí camera gi
 - **Phương pháp tham khảo:** chỉ kiểm tra đường dẫn (đủ 15 ảnh, nạp được mã Colab), chưa chạy lại vì cần `depth_pro.pt`.
 - **P3P (03/12/2026):** `tools/chay_p3p.py` cho file dự đoán giống từng byte với `ket_qua/p3p/`, trên cả Python 3.9 và 3.11; đánh giá ra đúng số trong bài.
 - **[11] với tiêu cự khóa, kiểm định (03/12/2026):** `tools/tham_khao_tieu_cu_khoa.py` cho file dự đoán giống từng byte với `ket_qua/tham_khao_tieu_cu_khoa/` (Python 3.11 có matplotlib); `tools/kiem_dinh_cap.py` cho đúng các số trong bài (Python 3.9).
-- **Video (04/12/2026):** chạy 10 khung video trong gói (Python 3.9): 10/10 trùng với `ket_qua/video/`; `tools/danh_gia_video.py` cho đúng số trong Bảng 8. Chưa chạy trên Pi 5.
+- **Video (04/12/2026):** chạy 10 khung video trong gói (Python 3.9): 10/10 trùng với `ket_qua/video/`; `tools/danh_gia_video.py` cho đúng số trong Bảng 8.
+- **Video trên Pi 5 (09/12/2026):** chạy bản GitHub (commit `295ebea`) trên Pi 5: 10/10 khung được chấp nhận, sai số ngang TB 4,86 m, lệch laptop TB 0,24 m, khoảng 3,9 s/khung khi chạy liên tiếp. Chi tiết: `ket_qua/video/KET_QUA_VIDEO.md`.
 - **Ablation (03/12/2026):** chạy lại `chay_camera_origin.py` trên laptop (421 s cho 120 bộ), rồi `tools/ablation_cac_buoc.py`: cả 5 bậc của 120 bộ trùng tuyệt đối với `ket_qua/ablation/laptop_replay_frozen.json`. `tools/ablation_depth_pro_day_du.py` đã chạy thử trong gói trên một bộ (D6_moi_1, cây 1-2-3) bằng Python 3.9: vị trí lệch 2×10⁻⁵ m so với lượt chạy đủ 120 bộ (Python 3.11) trong `ket_qua/ablation/fullfp32_*`, do khác phiên bản PyTorch; số trong bài lấy từ lượt đủ 120 bộ đó.
 
 ## Kết quả chính (120 bộ, sai số ngang)

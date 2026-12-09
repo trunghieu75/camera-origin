@@ -1,0 +1,699 @@
+[W1209 23:28:39.703932282 qlinear_dynamic.cpp:251] Warning: Currently, qnnpack incorrectly ignores reduce_range when it is set to true; this may change in a future release. (function operator())
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 8.343s
+AUTOMATIC VERTICAL: True []
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: joint_original
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/001_t3d6__frame_1__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "GEOMETRY_CHECKS_PASSED",
+    "rejection_reasons": [],
+    "warnings": [],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 91798.0,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 13.439792386253789,
+    "image_vertical_disagreement_deg": 0.07697263670163976,
+    "maximum_image_vertical_disagreement_deg": 1.5,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -46.07549750609982,
+      "north": -24.144097179673423,
+      "up": 13.439696645103808
+    },
+    "gps": {
+      "latitude": 21.00420718271326,
+      "longitude": 105.84297415983524,
+      "height": 13.439908943139017
+    }
+  },
+  "RMSE_m": 0.5929026842999894,
+  "timing": {
+    "depth_inference_or_cache_seconds": 8.39752302399998,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.049421555999998645,
+    "geometry_seconds": 1.1802155199999902,
+    "plots_seconds": 3.3889999997427367e-06,
+    "total_run_seconds": 9.699844332999987
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t3d6__frame_1__trees_1_2_3 10.091 s; camera ENU [-46.07549750609982, -24.144097179673423, 13.439696645103808] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.027s
+AUTOMATIC VERTICAL: False ['INSUFFICIENT_SPATIAL_SUPPORT']
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: joint_original
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/002_t3d6__frame_2__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "NO_ACCEPTED_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 100873.19000000003,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 8.067210308829763,
+    "image_vertical_disagreement_deg": null,
+    "maximum_image_vertical_disagreement_deg": null,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -36.15911448621506,
+      "north": -7.6443887242465465,
+      "up": 8.067184123966925
+    },
+    "gps": {
+      "latitude": 21.00435620842005,
+      "longitude": 105.84306953865058,
+      "height": 8.067291183397174
+    }
+  },
+  "RMSE_m": 0.8216471561473295,
+  "timing": {
+    "depth_inference_or_cache_seconds": 3.2592554139999947,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.04561565899999209,
+    "geometry_seconds": 0.38468160200000057,
+    "plots_seconds": 1.7959999922823044e-06,
+    "total_run_seconds": 4.200597721000008
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t3d6__frame_2__trees_1_2_3 4.575 s; camera ENU [-36.15911448621506, -7.6443887242465465, 8.067184123966925] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.026s
+AUTOMATIC VERTICAL: False ['INSUFFICIENT_SPATIAL_SUPPORT']
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: joint_original
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/003_t3d6__frame_3__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "NO_ACCEPTED_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 93536.92000000001,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 13.491663337528767,
+    "image_vertical_disagreement_deg": null,
+    "maximum_image_vertical_disagreement_deg": null,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -45.15872865342563,
+      "north": -21.645264810800285,
+      "up": 13.491578242445943
+    },
+    "gps": {
+      "latitude": 21.004229752218496,
+      "longitude": 105.84298297759663,
+      "height": 13.491774968802929
+    }
+  },
+  "RMSE_m": 0.9176185260774987,
+  "timing": {
+    "depth_inference_or_cache_seconds": 2.4359450920000256,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.04611528499998485,
+    "geometry_seconds": 0.22467254299999695,
+    "plots_seconds": 1.0550000126841041e-06,
+    "total_run_seconds": 2.762157046000027
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t3d6__frame_3__trees_1_2_3 3.139 s; camera ENU [-44.42966864542318, -19.635415228249087, 12.043554416376537] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.026s
+AUTOMATIC VERTICAL: False ['SPATIAL_JACKKNIFE_UNSTABLE']
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: joint_original
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/004_t3d6__frame_4__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "NO_ACCEPTED_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 91918.43330000002,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 11.765032260399353,
+    "image_vertical_disagreement_deg": null,
+    "maximum_image_vertical_disagreement_deg": null,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -43.15155644603492,
+      "north": -16.530672084146744,
+      "up": 11.76496893057551
+    },
+    "gps": {
+      "latitude": 21.004275947282146,
+      "longitude": 105.84300228308683,
+      "height": 11.76513637881726
+    }
+  },
+  "RMSE_m": 0.8913638756245431,
+  "timing": {
+    "depth_inference_or_cache_seconds": 1.8673253499999873,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.049259929000015745,
+    "geometry_seconds": 0.3813348269999892,
+    "plots_seconds": 2.239999986386465e-06,
+    "total_run_seconds": 2.3809656370000027
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t3d6__frame_4__trees_1_2_3 3.703 s; camera ENU [-43.15155644603492, -16.530672084146744, 11.76496893057551] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.026s
+AUTOMATIC VERTICAL: False ['INSUFFICIENT_SPATIAL_SUPPORT']
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: joint_original
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/005_t3d6__frame_5__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "NO_ACCEPTED_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 93952.83689999997,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 11.424600878061257,
+    "image_vertical_disagreement_deg": null,
+    "maximum_image_vertical_disagreement_deg": null,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -42.713860513983114,
+      "north": -15.953917547156193,
+      "up": 11.424539962178702
+    },
+    "gps": {
+      "latitude": 21.004281156539168,
+      "longitude": 105.84300649297566,
+      "height": 11.424702988006175
+    }
+  },
+  "RMSE_m": 0.8139805028390164,
+  "timing": {
+    "depth_inference_or_cache_seconds": 2.7783573950000005,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.045490217000008215,
+    "geometry_seconds": 0.22846141200000147,
+    "plots_seconds": 1.6660000028423383e-06,
+    "total_run_seconds": 3.1214876440000126
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t3d6__frame_5__trees_1_2_3 3.467 s; camera ENU [-42.713860513983114, -15.953917547156193, 11.424539962178702] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.025s
+AUTOMATIC VERTICAL: True []
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: baseline_fallback
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/006_t4d6__frame_1__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "POSE_DISAGREES_WITH_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 121635.0,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 16.632710050147683,
+    "image_vertical_disagreement_deg": 1.8167536321143778,
+    "maximum_image_vertical_disagreement_deg": 1.5,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -43.99888035779431,
+      "north": -17.922791089938606,
+      "up": 16.63264085377786
+    },
+    "gps": {
+      "latitude": 21.004263373749176,
+      "longitude": 105.84299413356327,
+      "height": 16.63281786814332
+    }
+  },
+  "RMSE_m": 0.8214246333850462,
+  "timing": {
+    "depth_inference_or_cache_seconds": 3.352891771000003,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.04901033900000584,
+    "geometry_seconds": 0.24296176099997524,
+    "plots_seconds": 1.92600001014398e-06,
+    "total_run_seconds": 4.27457064699999
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t4d6__frame_1__trees_1_2_3 4.835 s; camera ENU [-44.272189832814, -19.906644849891116, 18.00839199346416] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.026s
+AUTOMATIC VERTICAL: False ['INSUFFICIENT_SPATIAL_SUPPORT']
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: baseline_fallback
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/007_t4d6__frame_2__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "NO_ACCEPTED_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 121888.51029999994,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 14.581484106017928,
+    "image_vertical_disagreement_deg": null,
+    "maximum_image_vertical_disagreement_deg": null,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -41.67309050172667,
+      "north": -13.855420022059452,
+      "up": 14.581432078798786
+    },
+    "gps": {
+      "latitude": 21.004300110283456,
+      "longitude": 105.84301650364382,
+      "height": 14.58158329129219
+    }
+  },
+  "RMSE_m": 0.7430163090216448,
+  "timing": {
+    "depth_inference_or_cache_seconds": 2.2022970289999932,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.045383164999975634,
+    "geometry_seconds": 0.3854328500000008,
+    "plots_seconds": 1.982000014777441e-06,
+    "total_run_seconds": 2.6967730390000213
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t4d6__frame_2__trees_1_2_3 2.913 s; camera ENU [-41.67309050172667, -13.855420022059452, 14.581432078798786] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.025s
+AUTOMATIC VERTICAL: True []
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: baseline_fallback
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/008_t4d6__frame_3__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "GEOMETRY_CHECKS_PASSED",
+    "rejection_reasons": [],
+    "warnings": [],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 121572.60059999996,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 17.21789877034965,
+    "image_vertical_disagreement_deg": 1.7540833114252925,
+    "maximum_image_vertical_disagreement_deg": 2.188697245307437,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -44.593808210278276,
+      "north": -19.12507550035367,
+      "up": 17.21782448119369
+    },
+    "gps": {
+      "latitude": 21.00425251471054,
+      "longitude": 105.8429884113974,
+      "height": 17.21800913568586
+    }
+  },
+  "RMSE_m": 0.8508015070564366,
+  "timing": {
+    "depth_inference_or_cache_seconds": 3.3176055430000133,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.04826210300001321,
+    "geometry_seconds": 0.508455878999996,
+    "plots_seconds": 1.703999998881045e-06,
+    "total_run_seconds": 3.941526683999996
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t4d6__frame_3__trees_1_2_3 4.234 s; camera ENU [-44.60811317991001, -20.769943861060703, 18.509586212928312] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.026s
+AUTOMATIC VERTICAL: True []
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: baseline_fallback
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/009_t4d6__frame_4__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "POSE_DISAGREES_WITH_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 121052.69820000001,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 14.183171511483282,
+    "image_vertical_disagreement_deg": 3.6989756800945326,
+    "maximum_image_vertical_disagreement_deg": 1.5,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -41.505235648665625,
+      "north": -13.374634403702283,
+      "up": 14.183121534240843
+    },
+    "gps": {
+      "latitude": 21.004304452739735,
+      "longitude": 105.84301811809837,
+      "height": 14.183270622044802
+    }
+  },
+  "RMSE_m": 0.7322589161822359,
+  "timing": {
+    "depth_inference_or_cache_seconds": 2.769788951999999,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.04637878899998782,
+    "geometry_seconds": 0.5128447879999953,
+    "plots_seconds": 1.0919999908765021e-06,
+    "total_run_seconds": 3.3955808399999796
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t4d6__frame_4__trees_1_2_3 3.966 s; camera ENU [-42.08016824373164, -16.135733580233715, 17.259521307715918] accepted True
+AUTONOMOUS: image + JSON only; no manual ROIs
+FAST-CUT: 1/35 patches, Up estimated, 0.026s
+AUTOMATIC VERTICAL: True []
+FOCAL LOCKED: no focal grid search or EXIF blending
+JOINT original complete (depth only, focal locked)
+SELECTION FROZEN: baseline_fallback
+{
+  "outputs": "/home/camera/camera-origin-github-20261209/ket_qua_moi/video_pi5/010_t4d6__frame_5__trees_1_2_3/pipeline/baseline/original_pipeline",
+  "pose_accepted": true,
+  "pose_quality": {
+    "accepted": true,
+    "status": "LOW_CONFIDENCE",
+    "rejection_reasons": [],
+    "warnings": [
+      "POSE_DISAGREES_WITH_IMAGE_VERTICAL"
+    ],
+    "input_geometry": {
+      "consistent": true,
+      "reasons": [],
+      "geometry_status": "GOOD_GEOMETRY",
+      "geometry_score": 0.2880031952672637,
+      "signed_twice_area_EN_m2": -670.9836457702327,
+      "signed_twice_area_image_px2": 121059.89520000003,
+      "predicted_camera_side_for_positive_depth": "above",
+      "camera_above_landmark_plane_required": true,
+      "assumption": "Three supplied landmarks are ground points; camera should lie above their upward-oriented plane.",
+      "camera_reference_used": false,
+      "camera_height_used": false,
+      "pixels_or_GPS_modified": false
+    },
+    "camera_distance_above_landmark_plane_m": 16.873394206215043,
+    "image_vertical_disagreement_deg": 1.8876592757579596,
+    "maximum_image_vertical_disagreement_deg": 1.6165169920344025,
+    "protocol": {
+      "camera_above_landmark_plane": true,
+      "minimum_vertical_tolerance_deg": 1.5,
+      "vertical_sigma_multiplier": 3.0
+    },
+    "interpretation": "Acceptance checks measurement consistency only; it is not an absolute positioning-accuracy guarantee.",
+    "camera_reference_used": false,
+    "camera_height_used": false
+  },
+  "camera": {
+    "enu": {
+      "east": -43.73072504653962,
+      "north": -17.603707917396555,
+      "up": 16.873326340359245
+    },
+    "gps": {
+      "latitude": 21.004266255722786,
+      "longitude": 105.84299671278808,
+      "height": 16.873500617220998
+    }
+  },
+  "RMSE_m": 0.9502218238473334,
+  "timing": {
+    "depth_inference_or_cache_seconds": 3.643967199000002,
+    "neural_inference_rerun": true,
+    "automatic_vertical_seconds": 0.003864373999988402,
+    "geometry_seconds": 0.33304388499999504,
+    "plots_seconds": 1.0920000192982116e-06,
+    "total_run_seconds": 4.039568163000013
+  },
+  "evaluation_only": {
+    "available": false,
+    "disabled_by_user": true
+  },
+  "manual_ROIs_used": false
+}
+IMAGE_DONE t4d6__frame_5__trees_1_2_3 4.227 s; camera ENU [-44.18578906458253, -19.77685695568263, 17.701712295372506] accepted True
+BATCH_COMPLETE 10 images; model loaded once; depth computed fresh for every image; total 74.0 s
+EXIT=0
