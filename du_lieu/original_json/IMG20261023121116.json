@@ -1,0 +1,99 @@
+{
+  "image": "IMG20261023121116.jpg",
+  "source_d6_alias": "d6 (5).jpg",
+  "camera_height_m": 12.92,
+  "camera_height_note": "h = 12.92 + 1.95 = 14.87m",
+  "camera_focal_px": 6215.0,
+  "camera_focal_source": {
+    "method": "fixed_mean_depth_pro_fov_estimates_scaled_by_resolution",
+    "image_size_wh": [
+      8192,
+      6144
+    ],
+    "reference_focal_px": 6215.0,
+    "reference_size_wh": [
+      8192,
+      6144
+    ],
+    "calibration_verified": true,
+    "reference_focal_note": "OPPO Reno13 5G F1.8 calibrated focal length 6215.0 px at 8K (8192x6144)"
+  },
+  "height_uncertainty": {
+    "nominal_height_m": 14.87,
+    "delta_step_cm": 5,
+    "k_min": -6,
+    "k_max": 6,
+    "description": "Độ cao camera h_fixed = 14.87m (h = 12.92 + 1.95m; sai số delta_x = k * 5cm, k thuộc [-6, 6])"
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "Cây 1 (Bồn bán nguyệt góc trái gần)",
+      "pixel": [
+        1785.0,
+        4402.0
+      ],
+      "gps": [
+        21.004414,
+        105.843432,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "Cây 2 (Bồn bán nguyệt bờ bắc)",
+      "pixel": [
+        2929.0,
+        3981.0
+      ],
+      "gps": [
+        21.004382,
+        105.843622,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "Cây 3 (Bờ bắc-đông gần C7)",
+      "pixel": [
+        4423.0,
+        3874.0
+      ],
+      "gps": [
+        21.004248,
+        105.84369,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Cây 4 (Cạnh lối xe máy)",
+      "pixel": [
+        6584.0,
+        4004.0
+      ],
+      "gps": [
+        21.004037,
+        105.843678,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.00422222222222,
+    "longitude": 105.843,
+    "height": 12.92,
+    "description": "Camera D6 (21°00'15.2\"N 105°50'34.8\"E, h = 14.87m = 12.92 + 1.95m)"
+  },
+  "landmarks_note": "Chỉ có 4 bồn cây bán nguyệt trong khung hình: tree_5 (21.003835, 105.843668) chiếu ngoài mép phải tại x~8732 (>8192), còn bồn kế tiếp bên trái (21.004435, 105.843235) chiếu ngoài mép trái tại x~-785 (<0).",
+  "user_visual_approval": "Locked per user review of f18_d6_8k_verified.jpg",
+  "reference_height_note": "camera_height_m va ground_truth_gps.height dat 12.92 m theo thong nhat ngay 18/11/2026 (file goc: 14.87 m)",
+  "best3_known": {
+    "trees_1based": [
+      1,
+      2,
+      3
+    ],
+    "note": "Chi tham khao: bo 3 cay co sai so nho nhat trong cac lan da chay (chon theo sai so da biet). Khong xoa cay nao."
+  }
+}

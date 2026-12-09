@@ -1,0 +1,64 @@
+{
+ "image": "../anh/IMG20261023121127.jpg",
+ "camera_focal_px": 6215.0,
+ "camera_focal_source": {
+  "method": "fixed_mean_depth_pro_fov_estimates_scaled_by_resolution",
+  "image_size_wh": [
+   8192,
+   6144
+  ],
+  "reference_focal_px": 6215.0,
+  "reference_size_wh": [
+   8192,
+   6144
+  ],
+  "calibration_verified": true,
+  "reference_focal_note": "OPPO Reno13 5G F1.8 calibrated focal length 6215.0 px at 8K (8192x6144)"
+ },
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "description": "Cây 1 (Cây 3 cũ ở d6_1 - Bờ bắc-đông gần C7)",
+   "pixel": [
+    780.0,
+    3990.0
+   ],
+   "gps": [
+    21.004248,
+    105.84369,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_2",
+   "description": "Cây 2 (Cây 4 cũ ở d6_1 - Cạnh lối xe máy)",
+   "pixel": [
+    3080.0,
+    3900.0
+   ],
+   "gps": [
+    21.004037,
+    105.843678,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_4",
+   "description": "Cây 4 (Cây mới 1 - Bờ đông nam)",
+   "pixel": [
+    6175.0,
+    3910.0
+   ],
+   "gps": [
+    21.003711,
+    105.843561,
+    0.0
+   ]
+  }
+ ],
+ "pixel_resolution": [
+  8192,
+  6144
+ ],
+ "pixel_coordinate_system": "exif_oriented"
+}

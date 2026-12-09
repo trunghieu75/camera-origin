@@ -1,0 +1,2566 @@
+{
+ "description": "Dau vao PnP/P3P cho 2 video (tang 3 va tang 4 D6), 5 khung moi video, 3 cay. Khong co do sau.",
+ "ngay": "2026-12-03",
+ "nhan": "ban moi nhat (sau khi nguoi dung sua)",
+ "tieu_cu": {
+  "VIDEO_f1699": "do bang ban co (Pham Quang Huy, may OPPO CPH2363, video 1920x1080): NEN DUNG nhom nay",
+  "VIDEO_f1456": "gia tri danh dinh 0,7586*1920, chot truoc khi chay; CHUA kiem",
+  "VIDEO_f1643": "uoc luong tu diem triet tieu dung + goc chui cam bien, xem sau khi f1456 sai nhieu; CHUA kiem, chi de chan doan"
+ },
+ "luu_y": [
+  "Cac khung cung mot video khong doc lap; moi tang chi mot cho dung.",
+  "Khung 2-5 phan lon lan truyen nhan bang homography; cay 1 bi tan che, vi tri goc chi uoc luong.",
+  "Toa do cay la diem cham tren ban do, khong do tai cho.",
+  "Vi tri may tham chieu (gt_xy) cham tren Google Maps: chi de danh gia, khong dua vao bo giai.",
+  "H = 13 m (tang 3) va 17,5 m (tang 4); bai cua Huy ghi do bang day doi.",
+  "Moc dang dat z = 0; bai cua Huy dat mat tren chau cay o z = 0,5 m (chua ap dung).",
+  "VIDEO_f1456 va VIDEO_f1643 la hai gia tri thu truoc khi co tieu cu ban co, giu de doi chieu."
+ ],
+ "camera_gps_tham_chieu": [
+  21.004233,
+  105.842989
+ ],
+ "enu_reference_gps": [
+  21.004425253033848,
+  105.84341733107641,
+  0.0
+ ],
+ "bo": {
+  "VIDEO_f1699": [
+   {
+    "key": "t3d6__frame_1",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        233.0,
+        694.0
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        927.0,
+        528.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1480.0,
+        528.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -11.271,
+     "nghieng_deg": 1.072,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 300,
+     "t_video_s": 10.6876
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_2",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        199.64,
+        341.55
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        904.0,
+        168.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1469.0,
+        172.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -22.961,
+     "nghieng_deg": 0.912,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 428,
+     "t_video_s": 15.2637
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_3",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        442.5,
+        562.88
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1110.0,
+        405.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1694.0,
+        407.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -14.795,
+     "nghieng_deg": 1.97,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 566,
+     "t_video_s": 20.1518
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_4",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        391.36,
+        567.16
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1061.07,
+        409.03
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1636.34,
+        410.45
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -14.771,
+     "nghieng_deg": 1.604,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 922,
+     "t_video_s": 32.7731
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_5",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        443.57,
+        482.69
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1111.51,
+        329.48
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1700.02,
+        335.15
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -18.132,
+     "nghieng_deg": 1.304,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 1187,
+     "t_video_s": 42.092
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_1",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        240.0,
+        912.0
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        927.0,
+        693.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1473.0,
+        696.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -9.293,
+     "nghieng_deg": 0.994,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 242,
+     "t_video_s": 8.3923
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_2",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        275.34,
+        547.43
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        946.51,
+        331.55
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1498.22,
+        335.7
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -21.675,
+     "nghieng_deg": 0.978,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 371,
+     "t_video_s": 12.8861
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_3",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        509.84,
+        848.81
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1157.46,
+        647.99
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1741.46,
+        654.62
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -10.249,
+     "nghieng_deg": 2.534,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 617,
+     "t_video_s": 21.5825
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_4",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        199.15,
+        557.8
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        874.52,
+        328.71
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1421.47,
+        322.42
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -21.497,
+     "nghieng_deg": 1.767,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 1001,
+     "t_video_s": 35.2433
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_5",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        191.81,
+        850.12
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        880.52,
+        620.12
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1421.48,
+        615.24
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1699.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -11.697,
+     "nghieng_deg": 1.461,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 1181,
+     "t_video_s": 41.9098
+    },
+    "nguon": {}
+   }
+  ],
+  "VIDEO_f1456": [
+   {
+    "key": "t3d6__frame_1",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        233.0,
+        694.0
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        927.0,
+        528.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1480.0,
+        528.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -11.271,
+     "nghieng_deg": 1.072,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 300,
+     "t_video_s": 10.6876
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_2",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        199.64,
+        341.55
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        904.0,
+        168.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1469.0,
+        172.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -22.961,
+     "nghieng_deg": 0.912,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 428,
+     "t_video_s": 15.2637
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_3",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        442.5,
+        562.88
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1110.0,
+        405.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1694.0,
+        407.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -14.795,
+     "nghieng_deg": 1.97,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 566,
+     "t_video_s": 20.1518
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_4",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        391.36,
+        567.16
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1061.07,
+        409.03
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1636.34,
+        410.45
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -14.771,
+     "nghieng_deg": 1.604,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 922,
+     "t_video_s": 32.7731
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_5",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        443.57,
+        482.69
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1111.51,
+        329.48
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1700.02,
+        335.15
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -18.132,
+     "nghieng_deg": 1.304,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 1187,
+     "t_video_s": 42.092
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_1",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        240.0,
+        912.0
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        927.0,
+        693.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1473.0,
+        696.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -9.293,
+     "nghieng_deg": 0.994,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 242,
+     "t_video_s": 8.3923
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_2",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        275.34,
+        547.43
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        946.51,
+        331.55
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1498.22,
+        335.7
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -21.675,
+     "nghieng_deg": 0.978,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 371,
+     "t_video_s": 12.8861
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_3",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        509.84,
+        848.81
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1157.46,
+        647.99
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1741.46,
+        654.62
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -10.249,
+     "nghieng_deg": 2.534,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 617,
+     "t_video_s": 21.5825
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_4",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        199.15,
+        557.8
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        874.52,
+        328.71
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1421.47,
+        322.42
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -21.497,
+     "nghieng_deg": 1.767,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 1001,
+     "t_video_s": 35.2433
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_5",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        191.81,
+        850.12
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        880.52,
+        620.12
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1421.48,
+        615.24
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1456.5120000000002,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -11.697,
+     "nghieng_deg": 1.461,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 1181,
+     "t_video_s": 41.9098
+    },
+    "nguon": {}
+   }
+  ],
+  "VIDEO_f1643": [
+   {
+    "key": "t3d6__frame_1",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        233.0,
+        694.0
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        927.0,
+        528.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1480.0,
+        528.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -11.271,
+     "nghieng_deg": 1.072,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 300,
+     "t_video_s": 10.6876
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_2",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        199.64,
+        341.55
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        904.0,
+        168.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1469.0,
+        172.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -22.961,
+     "nghieng_deg": 0.912,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 428,
+     "t_video_s": 15.2637
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_3",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        442.5,
+        562.88
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1110.0,
+        405.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1694.0,
+        407.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "nguoi dung chinh tay"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -14.795,
+     "nghieng_deg": 1.97,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 566,
+     "t_video_s": 20.1518
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_4",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        391.36,
+        567.16
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1061.07,
+        409.03
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1636.34,
+        410.45
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -14.771,
+     "nghieng_deg": 1.604,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 922,
+     "t_video_s": 32.7731
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t3d6__frame_5",
+    "stem": "t3d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        443.57,
+        482.69
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1111.51,
+        329.48
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1700.02,
+        335.15
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 13.0,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -18.132,
+     "nghieng_deg": 1.304,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t3d6\\t3d6.mp4",
+     "chi_so_khung": 1187,
+     "t_video_s": 42.092
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_1",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        240.0,
+        912.0
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        927.0,
+        693.0
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1473.0,
+        696.0
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "khung tham chieu, cham bang mat"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -9.293,
+     "nghieng_deg": 0.994,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 242,
+     "t_video_s": 8.3923
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_2",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        275.34,
+        547.43
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        946.51,
+        331.55
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1498.22,
+        335.7
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -21.675,
+     "nghieng_deg": 0.978,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 371,
+     "t_video_s": 12.8861
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_3",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        509.84,
+        848.81
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        1157.46,
+        647.99
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1741.46,
+        654.62
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -10.249,
+     "nghieng_deg": 2.534,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 617,
+     "t_video_s": 21.5825
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_4",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        199.15,
+        557.8
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        874.52,
+        328.71
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1421.47,
+        322.42
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -21.497,
+     "nghieng_deg": 1.767,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 1001,
+     "t_video_s": 35.2433
+    },
+    "nguon": {}
+   },
+   {
+    "key": "t4d6__frame_5",
+    "stem": "t4d6",
+    "trees": "1-2-3",
+    "ref": {
+     "landmarks": [
+      {
+       "id": "cay_1",
+       "pixel_uv": [
+        191.81,
+        850.12
+       ],
+       "gps": [
+        21.004425253033848,
+        105.84341733107641,
+        0.0
+       ],
+       "enu_m": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_2",
+       "pixel_uv": [
+        880.52,
+        620.12
+       ],
+       "gps": [
+        21.004267501987435,
+        105.84367616422044,
+        0.0
+       ],
+       "enu_m": [
+        26.910220842168265,
+        -17.46571405589344,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      },
+      {
+       "id": "cay_3",
+       "pixel_uv": [
+        1421.48,
+        615.24
+       ],
+       "gps": [
+        21.004052892418375,
+        105.84365877751856,
+        0.0
+       ],
+       "enu_m": [
+        25.10260574745417,
+        -41.22666203001342,
+        0.0
+       ],
+       "cach_lay_nhan": "lan truyen homography tu khung 1"
+      }
+     ],
+     "focal_px": 1643.0,
+     "image_size_wh": [
+      1920,
+      1080
+     ],
+     "H": 17.5,
+     "gt_xy": [
+      -44.532498153942605,
+      -21.285635572599798
+     ]
+    },
+    "cam_bien": {
+     "chui_deg": -11.697,
+     "nghieng_deg": 1.461,
+     "ghi_chu": "tu cam bien trong luc; quy uoc truc chua kiem"
+    },
+    "khung_goc": {
+     "video": "data\\Data2_12\\Data2_12\\t4d6\\t4d6.mp4",
+     "chi_so_khung": 1181,
+     "t_video_s": 41.9098
+    },
+    "nguon": {}
+   }
+  ]
+ },
+ "hieu_chuan_ban_co": {
+  "nguon": "bai K210 cua Pham Quang Huy (chua xem tep hieu chuan goc)",
+  "fx": 1699.8,
+  "fy": 1697.5,
+  "cx": 951.9,
+  "cy": 560.7,
+  "k1": 0.098,
+  "k2": -0.25,
+  "ghi_chu": "cac nhom trong bo chi dung focal_px, tam anh giua khung, KHONG khu meo"
+ }
+}

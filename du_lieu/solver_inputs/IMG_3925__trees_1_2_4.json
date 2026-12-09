@@ -1,0 +1,63 @@
+{
+ "image": "../anh/IMG_3925_cpuRGB.png",
+ "camera_focal_px": 3000.0,
+ "camera_focal_source": {
+  "method": "datasheet",
+  "device": "Apple iPhone 14",
+  "camera_module": "Main camera 26mm f/1.5",
+  "focal_length_mm": 5.7,
+  "sensor_pixel_pitch_um": 1.9,
+  "image_size_wh": [
+   3024,
+   4032
+  ],
+  "formula": "5.7mm / 1.9um = 3000.0 px"
+ },
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "description": "Cây cau vua #1 ngoài cùng bên trái (thân xám thẳng trước gian sảnh có 2 cục nóng)",
+   "pixel": [
+    571.0,
+    3364.0
+   ],
+   "gps": [
+    21.004066,
+    105.844125,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_2",
+   "description": "Cây cau vua #2 (thân trên có tàu lá khô nâu rủ, trước cột phải sảnh)",
+   "pixel": [
+    1485.0,
+    3157.0
+   ],
+   "gps": [
+    21.0040595,
+    105.844204,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_4",
+   "description": "Cây cau vua #4 ngoài cùng bên phải (trước cánh nhà thụt vào có lan can)",
+   "pixel": [
+    2579.0,
+    2915.0
+   ],
+   "gps": [
+    21.004055,
+    105.844313,
+    0.0
+   ]
+  }
+ ],
+ "pixel_resolution": [
+  3024,
+  4032
+ ],
+ "pixel_coordinate_system": "exif_oriented",
+ "image_note": "PNG = pixel RGB của IMG_3925.HEIC giải mã trên laptop (pillow-heif 0.15), dùng cho cả laptop và Pi như lượt chạy 25/11/2026"
+}

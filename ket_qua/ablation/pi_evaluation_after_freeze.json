@@ -1,0 +1,6577 @@
+{
+ "frozen_sha256_before_reference_read": "4368233c522d310804fed5510440baf09b33bddcdefec7521f171cf90a97c1fe",
+ "summary": {
+  "a_raw": {
+   "accepted": 109,
+   "mean_m": 5.879355320547492,
+   "image_mean_m": 5.735048578530727,
+   "median_m": 4.776207370095608,
+   "p25_m": 2.9351091600474417,
+   "p75_m": 8.20812165015635,
+   "max_m": 48.61295357277827,
+   "le5": 57,
+   "gt10": 20,
+   "gt20": 1,
+   "mean_abs_height_m": 3.8047327091963106
+  },
+  "a2_raw_up": {
+   "accepted": 120,
+   "mean_m": 4.72767873149752,
+   "image_mean_m": 4.23769449091172,
+   "median_m": 4.121086131286619,
+   "p25_m": 1.9433708524477615,
+   "p75_m": 6.439931265094517,
+   "max_m": 11.862160147315505,
+   "le5": 73,
+   "gt10": 13,
+   "gt20": 0,
+   "mean_abs_height_m": 1.0598521992276553
+  },
+  "b_refine": {
+   "accepted": 109,
+   "mean_m": 4.666305569356125,
+   "image_mean_m": 4.8593356743780305,
+   "median_m": 3.604272771491775,
+   "p25_m": 2.6741715318028114,
+   "p75_m": 5.668329621414484,
+   "max_m": 48.61295357277827,
+   "le5": 75,
+   "gt10": 8,
+   "gt20": 1,
+   "mean_abs_height_m": 2.0891333436546544
+  },
+  "c_up": {
+   "accepted": 120,
+   "mean_m": 4.057057981205836,
+   "image_mean_m": 3.783039735389638,
+   "median_m": 3.5769662248365366,
+   "p25_m": 2.4248883380275417,
+   "p75_m": 5.301395335867733,
+   "max_m": 11.435835020846818,
+   "le5": 86,
+   "gt10": 5,
+   "gt20": 0,
+   "mean_abs_height_m": 0.9734998295233315
+  },
+  "d_guarded": {
+   "accepted": 120,
+   "mean_m": 4.0372022132984515,
+   "image_mean_m": 3.7671551210637304,
+   "median_m": 3.620004530354775,
+   "p25_m": 2.5599372179165454,
+   "p75_m": 5.301395335867733,
+   "max_m": 10.609001197939735,
+   "le5": 86,
+   "gt10": 3,
+   "gt20": 0,
+   "mean_abs_height_m": 0.9616497929143981
+  },
+  "e_full": {
+   "accepted": 120,
+   "mean_m": 4.030320843083686,
+   "image_mean_m": 3.761650025818268,
+   "median_m": 3.5972385189891494,
+   "p25_m": 2.5599372179165454,
+   "p75_m": 5.301395335867037,
+   "max_m": 10.609001271134133,
+   "le5": 86,
+   "gt10": 3,
+   "gt20": 0,
+   "mean_abs_height_m": 0.9640684886425712
+  }
+ },
+ "rows": {
+  "a_raw": [
+   {
+    "case": "IMG20261021165213__trees_1_2_3",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.430408371176876,
+    "abs_height_m": 0.9178484185817251,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 11.435835020846818,
+    "abs_height_m": 0.483382264704904,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.957665860083786,
+    "abs_height_m": 0.2657860577954061,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.913662279787303,
+    "abs_height_m": 0.13807496099191852,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.615148229350673,
+    "abs_height_m": 0.09606385306338439,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.926255462172541,
+    "abs_height_m": 0.23843171833552468,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.571081389498653,
+    "abs_height_m": 0.6932703025005615,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.272475145850734,
+    "abs_height_m": 0.35431787470249176,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.535787129567224,
+    "abs_height_m": 0.5322222550946449,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_3_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.599221754246217,
+    "abs_height_m": 0.29912946422746245,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_3",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 7.503281896237673,
+    "abs_height_m": 3.3911004363285766,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 5.9612261335280605,
+    "abs_height_m": 1.1367194299142902,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 11.33900547279628,
+    "abs_height_m": 1.5944503173916669,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.0365304900041235,
+    "abs_height_m": 1.3619931390914743,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 10.386137598099054,
+    "abs_height_m": 1.0310304872209919,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 9.955425454110555,
+    "abs_height_m": 2.4000225089179725,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 5.878253981781774,
+    "abs_height_m": 2.783713608648375,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 12.965565845370824,
+    "abs_height_m": 0.6683178005683654,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 12.498580828772688,
+    "abs_height_m": 3.0787945387757425,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_3_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.064919073496512,
+    "abs_height_m": 29.363054796488598,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_3",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 2.6071921603905563,
+    "abs_height_m": 1.9627494078588654,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 0.8910541763358875,
+    "abs_height_m": 1.3362769000319048,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.059688547141303,
+    "abs_height_m": 1.3423079589708564,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121059__trees_2_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 4.477516968159907,
+    "abs_height_m": 0.9915890269944576,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_3",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 48.61295357277827,
+    "abs_height_m": 55.486793520912286,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 2.8237792570643903,
+    "abs_height_m": 8.121566407540667,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 4.957988825086269,
+    "abs_height_m": 10.567237350622696,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121101__trees_2_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 3.581656839340041,
+    "abs_height_m": 11.849489102566851,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_3",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.400817383291283,
+    "abs_height_m": 1.193510124028478,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.428964679689108,
+    "abs_height_m": 2.676972930507084,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.4974324819695,
+    "abs_height_m": 3.068311671532758,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.931797896760894,
+    "abs_height_m": 7.0886343158954315,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 2.394932652891038,
+    "abs_height_m": 5.356565592823911,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.424898723703715,
+    "abs_height_m": 4.001584814571851,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_4",
+    "image": "IMG20261023121107",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.2119380304826968,
+    "abs_height_m": 8.928406713561765,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 2.3151288189410817,
+    "abs_height_m": 4.528600084909671,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121107__trees_3_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.2740115198426625,
+    "abs_height_m": 3.0906123789196744,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_3",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.007981757962081,
+    "abs_height_m": 2.111609281985647,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.5307981641594381,
+    "abs_height_m": 1.381837365312938,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 4.576025594206325,
+    "abs_height_m": 0.6552218164507195,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 0.5784036817317072,
+    "abs_height_m": 2.145685627617002,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 4.013015971800983,
+    "abs_height_m": 1.1676104791354511,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.6016714242200747,
+    "abs_height_m": 0.8466033330439373,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 7.366582197738469,
+    "abs_height_m": 3.3148116685791553,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 9.176879108349796,
+    "abs_height_m": 2.156388190588748,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 8.0928417316152,
+    "abs_height_m": 1.1030544666462507,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121109__trees_3_4_5",
+    "image": "IMG20261023121109",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_3",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 3.523715238305113,
+    "abs_height_m": 1.4921422485814357,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.3663126621726716,
+    "abs_height_m": 1.3246546793988685,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.9829252874284569,
+    "abs_height_m": 2.0464908392461307,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121116__trees_2_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 5.631569772178599,
+    "abs_height_m": 2.9813336257119225,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_3",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 5.887437470976125,
+    "abs_height_m": 0.17566239219607205,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 1.6457723453492172,
+    "abs_height_m": 0.06165771480993598,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.9957351753616748,
+    "abs_height_m": 0.4114645151063723,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.762021659621999,
+    "abs_height_m": 1.1917993045126085,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.874483144733208,
+    "abs_height_m": 0.5389651479383097,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.7279735155179,
+    "abs_height_m": 0.7111419129015868,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.060196226264079,
+    "abs_height_m": 3.052752800175236,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 6.627685701302251,
+    "abs_height_m": 2.5585203649286257,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 6.2456711382161005,
+    "abs_height_m": 3.143661180249003,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_3_4_5",
+    "image": "IMG20261023121119",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_3",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 7.207206289105269,
+    "abs_height_m": 2.6651370769734157,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.437999646679641,
+    "abs_height_m": 4.412367030457363,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.519667302085357,
+    "abs_height_m": 4.630436893917059,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 8.418069128785403,
+    "abs_height_m": 14.142491548604996,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.709103081783811,
+    "abs_height_m": 8.496966124835373,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.370962706075298,
+    "abs_height_m": 5.638323520055069,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_4",
+    "image": "IMG20261023121124",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 10.974653760282282,
+    "abs_height_m": 18.905127018405096,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.700795162256229,
+    "abs_height_m": 6.388742256492412,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121124__trees_3_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 11.171608361730252,
+    "abs_height_m": 3.4966663527448834,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_3",
+    "image": "IMG20261023121127",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.9568676974754764,
+    "abs_height_m": 1.5046320564228743,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.1138381805334805,
+    "abs_height_m": 2.605423341334845,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.399208212007785,
+    "abs_height_m": 3.4071182972430716,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.4911040950552428,
+    "abs_height_m": 3.0892873396327456,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.5022067120911693,
+    "abs_height_m": 2.6666413061730676,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 2.7549310301595638,
+    "abs_height_m": 4.781558059248352,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.152885794029676,
+    "abs_height_m": 4.268892532316505,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.2688343976991456,
+    "abs_height_m": 3.3178460683376283,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_3_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 10.438506162474198,
+    "abs_height_m": 4.687539815415503,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_3",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 7.330801110224858,
+    "abs_height_m": 1.1308174155333148,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 1.0357636621899848,
+    "abs_height_m": 0.8073061286912608,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.6391103248721395,
+    "abs_height_m": 0.056801790093258475,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.297207523122067,
+    "abs_height_m": 2.2539403069450614,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.4161873054550735,
+    "abs_height_m": 1.2771847713740776,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.330605405236802,
+    "abs_height_m": 1.684461527110006,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.188291555162581,
+    "abs_height_m": 4.813599032123436,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 10.298489209265108,
+    "abs_height_m": 4.122386411759779,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 9.684892309553318,
+    "abs_height_m": 5.830425895039587,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_3_4_5",
+    "image": "IMG20261023121201",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_3",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 1.2815082813380636,
+    "abs_height_m": 1.0677450621582327,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.9880775572550319,
+    "abs_height_m": 1.0693173463632775,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.79603958980877,
+    "abs_height_m": 1.1607419026610586,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.3802125364412166,
+    "abs_height_m": 1.341623151572838,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.827010414296767,
+    "abs_height_m": 1.5641272025131716,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_1_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.7037839342914936,
+    "abs_height_m": 1.5818007310494338,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.372130033715222,
+    "abs_height_m": 1.089890247947972,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 6.371962258522246,
+    "abs_height_m": 1.7497839141253202,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_2_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 5.983033350917107,
+    "abs_height_m": 1.7645989613249728,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3645__trees_3_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 10.603870107678976,
+    "abs_height_m": 3.4648700534195935,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_3",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.9775418067187128,
+    "abs_height_m": 4.800498887619694,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.6213232423342153,
+    "abs_height_m": 2.3217513513756174,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 5.837658333587819,
+    "abs_height_m": 2.090575503254529,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.17442749383110803,
+    "abs_height_m": 0.020014642503783264,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.690461408285851,
+    "abs_height_m": 1.5308559341563033,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.268643277472401,
+    "abs_height_m": 2.291400396370605,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.2180697000686904,
+    "abs_height_m": 1.3560438652141453,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 8.710508454312196,
+    "abs_height_m": 1.088267472252321,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 8.3234015686975,
+    "abs_height_m": 2.4346018795836812,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_3_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 9.290102996640742,
+    "abs_height_m": 12.188958759592394,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_3",
+    "image": "IMG_3924",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_4",
+    "image": "IMG_3924",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3924__trees_1_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 5.064697774788679,
+    "abs_height_m": 11.09619729411664,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3924__trees_2_3_4",
+    "image": "IMG_3924",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_3",
+    "image": "IMG_3925",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_4",
+    "image": "IMG_3925",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3925__trees_1_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 4.776207370095608,
+    "abs_height_m": 13.767154092649328,
+    "branch": null,
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3925__trees_2_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.7653434033285729,
+    "abs_height_m": 5.800925242583647,
+    "branch": null,
+    "label": "raw_depth_pro"
+   }
+  ],
+  "a2_raw_up": [
+   {
+    "case": "IMG20261021165213__trees_1_2_3",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.430408371176876,
+    "abs_height_m": 0.9178484185817251,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 11.435835020846818,
+    "abs_height_m": 0.483382264704904,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.957665860083786,
+    "abs_height_m": 0.2657860577954061,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.913662279787303,
+    "abs_height_m": 0.13807496099191852,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.615148229350673,
+    "abs_height_m": 0.09606385306338439,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.926255462172541,
+    "abs_height_m": 0.23843171833552468,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.571081389498653,
+    "abs_height_m": 0.6932703025005615,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.272475145850734,
+    "abs_height_m": 0.35431787470249176,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.535787129567224,
+    "abs_height_m": 0.5322222550946449,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_3_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.599221754246217,
+    "abs_height_m": 0.29912946422746245,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_3",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 7.014458565897974,
+    "abs_height_m": 1.367946864191648,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.4376792483911744,
+    "abs_height_m": 1.2373233748410382,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 10.609001197939735,
+    "abs_height_m": 1.0810823077063372,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.0365304900041235,
+    "abs_height_m": 1.3619931390914743,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.93891723281847,
+    "abs_height_m": 1.018614394579787,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 9.084986498562028,
+    "abs_height_m": 1.0049732055753555,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 5.878253981781774,
+    "abs_height_m": 2.783713608648375,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.574430980228277,
+    "abs_height_m": 1.057474248637714,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 9.592239243233669,
+    "abs_height_m": 1.0547009019334812,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_3_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 11.862160147315505,
+    "abs_height_m": 0.3032847897133486,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_3",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.611834756936236,
+    "abs_height_m": 1.1287538545691511,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 0.7679418116011285,
+    "abs_height_m": 1.2197569164837194,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.612540021368407,
+    "abs_height_m": 1.1317709344022795,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_2_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 3.08359112834817,
+    "abs_height_m": 1.5395685049009007,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_3",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 9.04509352695055,
+    "abs_height_m": 0.4944695771351455,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 2.3079925508894266,
+    "abs_height_m": 0.13163059246119957,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 4.105220481311578,
+    "abs_height_m": 0.22126426603068516,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_2_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 0.986316281219087,
+    "abs_height_m": 0.06477336527945887,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_3",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 5.516742718051503,
+    "abs_height_m": 1.0114225205995329,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.292819750121267,
+    "abs_height_m": 0.9487260271180329,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.5842012707746114,
+    "abs_height_m": 0.740768017045534,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.440681937328963,
+    "abs_height_m": 1.0334085083188302,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.896484997427094,
+    "abs_height_m": 0.788559617509538,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.1669704503192726,
+    "abs_height_m": 0.7456889402031024,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 5.270007675251893,
+    "abs_height_m": 1.2257308987555575,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.110898587983442,
+    "abs_height_m": 0.8381046990883458,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.0374221889427861,
+    "abs_height_m": 0.7878400783727582,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_3_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 0.9178907875312826,
+    "abs_height_m": 0.5419025477062434,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_3",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.423835467733574,
+    "abs_height_m": 0.5188652314236446,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 0.46771258933266174,
+    "abs_height_m": 0.9037981126661325,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.23238104723258,
+    "abs_height_m": 1.2526440436904007,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.6151388908551927,
+    "abs_height_m": 0.7574200391073553,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.3006266637341373,
+    "abs_height_m": 1.146192825677705,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.5533841645535946,
+    "abs_height_m": 0.9745842520518693,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.332194280775761,
+    "abs_height_m": 1.1725227346257263,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 7.477385910261238,
+    "abs_height_m": 1.4984021608331002,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 6.0513710098366005,
+    "abs_height_m": 1.2199005735389772,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_3_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.985252897352292,
+    "abs_height_m": 1.2698188326973092,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_3",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 2.874290524286483,
+    "abs_height_m": 0.47640210072114364,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.821342877788522,
+    "abs_height_m": 0.5757146755290634,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 2.798712992477693,
+    "abs_height_m": 0.5082321073347043,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_2_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 3.6393992779051265,
+    "abs_height_m": 0.8727649681538647,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_3",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 5.887437470976125,
+    "abs_height_m": 0.17566239219607205,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 1.6457723453492172,
+    "abs_height_m": 0.06165771480993598,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.9957351753616748,
+    "abs_height_m": 0.4114645151063723,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.316627341368711,
+    "abs_height_m": 1.1887408439553262,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.4501442661986146,
+    "abs_height_m": 1.5774397294028741,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.632839558342666,
+    "abs_height_m": 1.4378804785286512,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.978960471071242,
+    "abs_height_m": 1.6102671752353093,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 5.311857889406347,
+    "abs_height_m": 1.9005431630538272,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.374416772591216,
+    "abs_height_m": 1.7119048458708814,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_3_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.171537447194428,
+    "abs_height_m": 1.811753173858234,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_3",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 6.468338066389296,
+    "abs_height_m": 0.5483240055096612,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.8416101963865605,
+    "abs_height_m": 0.6967030027023995,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.0840284175097636,
+    "abs_height_m": 0.562919607840989,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.83185199368333,
+    "abs_height_m": 0.6909231541567635,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 1.4315801049172427,
+    "abs_height_m": 0.5100214898937381,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 1.6901999492313675,
+    "abs_height_m": 0.45845263603221476,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.412205511310268,
+    "abs_height_m": 0.7330672028498313,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.839645279984533,
+    "abs_height_m": 0.4911384704363968,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.970679463269518,
+    "abs_height_m": 0.38898080812550795,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_3_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 6.983796318846042,
+    "abs_height_m": 0.4505745834839576,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_3",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.221102491900009,
+    "abs_height_m": 0.6454806065177667,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.9568676974754764,
+    "abs_height_m": 1.5046320564228743,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.581518618854952,
+    "abs_height_m": 0.450494605930146,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.033973131172148,
+    "abs_height_m": 0.289427684146208,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.080069313496669,
+    "abs_height_m": 0.373303052631373,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.136951781261659,
+    "abs_height_m": 0.27646565991994976,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.6657812697674155,
+    "abs_height_m": 0.07648874053154664,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.867398394647667,
+    "abs_height_m": 0.9745779595308477,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.936813624047941,
+    "abs_height_m": 0.7454549058575193,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_3_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 10.514333855466313,
+    "abs_height_m": 2.2510079003057815,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_3",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 7.330801110224858,
+    "abs_height_m": 1.1308174155333148,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 1.718528553005092,
+    "abs_height_m": 0.8841509258312001,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.5526780031802434,
+    "abs_height_m": 1.3962863157899825,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.4100451670167753,
+    "abs_height_m": 0.753231906862263,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.7469699759799484,
+    "abs_height_m": 1.3140228340224276,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.2755393048381287,
+    "abs_height_m": 1.1188548797059603,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.24903321746757,
+    "abs_height_m": 1.202991822451411,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 8.11515212469874,
+    "abs_height_m": 1.672077257401174,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.331893147640943,
+    "abs_height_m": 1.3697690253006822,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_3_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.977356515723784,
+    "abs_height_m": 1.5100424962812156,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_3",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.8803898410846459,
+    "abs_height_m": 2.752549164166725,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.3410259208999276,
+    "abs_height_m": 2.771327180358888,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.822411246239095,
+    "abs_height_m": 2.6145752022797435,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 1.0897567529957515,
+    "abs_height_m": 2.75697387162929,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.6357362892177747,
+    "abs_height_m": 2.600370370516469,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.8192719035539953,
+    "abs_height_m": 2.5813971671255054,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.0654063925754174,
+    "abs_height_m": 3.299911494703819,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.8168880150552207,
+    "abs_height_m": 2.8638641163950904,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_2_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.4884741144703995,
+    "abs_height_m": 2.8530705683759034,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_3_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 5.774738591279361,
+    "abs_height_m": 2.4158407606060326,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_3",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.748365611049157,
+    "abs_height_m": 0.8358253371827846,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.6213232423342153,
+    "abs_height_m": 2.3217513513756174,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 5.837658333587819,
+    "abs_height_m": 2.090575503254529,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.17442749383110803,
+    "abs_height_m": 0.020014642503783264,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.690461408285851,
+    "abs_height_m": 1.5308559341563033,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.268643277472401,
+    "abs_height_m": 2.291400396370605,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.2180697000686904,
+    "abs_height_m": 1.3560438652141453,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 8.710508454312196,
+    "abs_height_m": 1.088267472252321,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 8.3234015686975,
+    "abs_height_m": 2.4346018795836812,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_3_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 8.457666199913657,
+    "abs_height_m": 0.3436567183434285,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_3",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.7411214431813604,
+    "abs_height_m": 0.9388687906827986,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.0579819494385425,
+    "abs_height_m": 0.17366768724610893,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.1220938879366997,
+    "abs_height_m": 0.3972775323583484,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_2_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.851710849860042,
+    "abs_height_m": 0.3816159162253232,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_3",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.679525154369644,
+    "abs_height_m": 1.0716973726864314,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.7755969094120119,
+    "abs_height_m": 0.22479590151164608,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.8820698339343054,
+    "abs_height_m": 0.48285803584029985,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_2_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.7907743121554058,
+    "abs_height_m": 0.29957610140282753,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   }
+  ],
+  "b_refine": [
+   {
+    "case": "IMG20261021165213__trees_1_2_3",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.430408371176876,
+    "abs_height_m": 0.9178484185817251,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 11.435835020846818,
+    "abs_height_m": 0.483382264704904,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.957665860083786,
+    "abs_height_m": 0.2657860577954061,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.857539532444874,
+    "abs_height_m": 0.44669752309478383,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.70508947065037,
+    "abs_height_m": 0.12234011945965761,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.842255672935748,
+    "abs_height_m": 0.16973072577295412,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 2.2128837048793453,
+    "abs_height_m": 0.39672895655387563,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.230232854443343,
+    "abs_height_m": 0.21828550195388452,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.2678474671808955,
+    "abs_height_m": 0.2716684093310917,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_3_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.099901097943009,
+    "abs_height_m": 0.12589832997170447,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_3",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 7.503281896237673,
+    "abs_height_m": 3.3911004363285766,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 5.9612261335280605,
+    "abs_height_m": 1.1367194299142902,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 11.33900547279628,
+    "abs_height_m": 1.5944503173916669,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.021469955657889,
+    "abs_height_m": 1.2838567199968427,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.14225460831684,
+    "abs_height_m": 1.0642255184616722,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.3505619804521185,
+    "abs_height_m": 1.032548910981479,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.9029098534670283,
+    "abs_height_m": 1.4997478887070805,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.703458088860018,
+    "abs_height_m": 1.3153058188043563,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.874164515769656,
+    "abs_height_m": 1.3507550319760284,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_3_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.0239835618148243,
+    "abs_height_m": 1.2716666993301349,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_3",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.0749538543301924,
+    "abs_height_m": 1.4315766202846678,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 2.172265451974812,
+    "abs_height_m": 1.1290663321178531,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.059688547141303,
+    "abs_height_m": 1.3423079589708564,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121059__trees_2_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 4.477516968159907,
+    "abs_height_m": 0.9915890269944576,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_3",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 48.61295357277827,
+    "abs_height_m": 55.486793520912286,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 4.466524092624443,
+    "abs_height_m": 0.07589942372012892,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 5.126594600332678,
+    "abs_height_m": 0.18952278157793678,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_2_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 3.0345447572517057,
+    "abs_height_m": 0.16912329062720133,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_3",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.3754109205494527,
+    "abs_height_m": 1.1058042398266181,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 4.959185488753341,
+    "abs_height_m": 0.9894450359177878,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 2.9739311487323237,
+    "abs_height_m": 0.6657312745985582,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.931797896760894,
+    "abs_height_m": 7.0886343158954315,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.0296666625207314,
+    "abs_height_m": 0.6832967897881481,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.431452101241092,
+    "abs_height_m": 0.7290954526186653,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_4",
+    "image": "IMG20261023121107",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.2119380304826968,
+    "abs_height_m": 8.928406713561765,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.170051406490304,
+    "abs_height_m": 0.7529400842489409,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_3_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.437812371035766,
+    "abs_height_m": 0.3430546785011419,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_3",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.6905585191977348,
+    "abs_height_m": 0.7027051116729695,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.3205464240896867,
+    "abs_height_m": 0.6941539671879635,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.091667608882184,
+    "abs_height_m": 0.8271850853325677,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.890551908350964,
+    "abs_height_m": 0.6668394733008913,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.5902042664865244,
+    "abs_height_m": 0.7767815415426877,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.343833340673117,
+    "abs_height_m": 0.7532595316251207,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 7.366582197738469,
+    "abs_height_m": 3.3148116685791553,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 9.176879108349796,
+    "abs_height_m": 2.156388190588748,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.321017093000639,
+    "abs_height_m": 0.9546378661048429,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_3_4_5",
+    "image": "IMG20261023121109",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_3",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.6037026504991803,
+    "abs_height_m": 0.5679898147494775,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 5.180538348145904,
+    "abs_height_m": 0.23594903560398883,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.9829252874284569,
+    "abs_height_m": 2.0464908392461307,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121116__trees_2_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 5.631569772178599,
+    "abs_height_m": 2.9813336257119225,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_3",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 0.8740093222990636,
+    "abs_height_m": 1.257995593166541,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 1.6958860963359204,
+    "abs_height_m": 1.2420735931343803,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.959485983461574,
+    "abs_height_m": 1.4974614392314152,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.644884974745605,
+    "abs_height_m": 1.2327719707613252,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.4698689553037703,
+    "abs_height_m": 1.4527212102637375,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.181522478387946,
+    "abs_height_m": 1.3913799702049818,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.060196226264079,
+    "abs_height_m": 3.052752800175236,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 6.627685701302251,
+    "abs_height_m": 2.5585203649286257,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 6.2456711382161005,
+    "abs_height_m": 3.143661180249003,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121119__trees_3_4_5",
+    "image": "IMG20261023121119",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_3",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.923002850132277,
+    "abs_height_m": 0.5825922664021466,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.567408109394098,
+    "abs_height_m": 0.6323717075937676,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.303947405473585,
+    "abs_height_m": 0.33252529872724246,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.490566437883235,
+    "abs_height_m": 0.6384425386565624,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.6116205757876876,
+    "abs_height_m": 0.3565589696448832,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.4178099126147696,
+    "abs_height_m": 0.43221040061701643,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_4",
+    "image": "IMG20261023121124",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 1.7803023267636355,
+    "abs_height_m": 0.19906086919312038,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4874842811296443,
+    "abs_height_m": 0.287670384023583,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_3_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4040230236601743,
+    "abs_height_m": 0.029879605104843776,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_3",
+    "image": "IMG20261023121127",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.991249219903245,
+    "abs_height_m": 0.1835659055111556,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.388631203843039,
+    "abs_height_m": 0.5326938536178076,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.8068668447309255,
+    "abs_height_m": 0.2749964154640576,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.435088894644321,
+    "abs_height_m": 0.4268423225145792,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.5022067120911693,
+    "abs_height_m": 2.6666413061730676,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.805593609558975,
+    "abs_height_m": 0.13623929016434033,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.17015966137022,
+    "abs_height_m": 1.0024035861675795,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 3.2688343976991456,
+    "abs_height_m": 3.3178460683376283,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121127__trees_3_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 10.438506162474198,
+    "abs_height_m": 4.687539815415503,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_3",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.803311639668258,
+    "abs_height_m": 0.6383500743442578,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.985426121799683,
+    "abs_height_m": 0.7207820270582506,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.655008833412291,
+    "abs_height_m": 0.9647531611919291,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.9528170159472302,
+    "abs_height_m": 0.7246612425347099,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.291376572901591,
+    "abs_height_m": 0.9445270495068705,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.234705639329173,
+    "abs_height_m": 0.8945261469015726,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.188291555162581,
+    "abs_height_m": 4.813599032123436,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 10.298489209265108,
+    "abs_height_m": 4.122386411759779,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.725021996122079,
+    "abs_height_m": 1.1112641467974367,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_3_4_5",
+    "image": "IMG20261023121201",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_3",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 1.2815082813380636,
+    "abs_height_m": 1.0677450621582327,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.9880775572550319,
+    "abs_height_m": 1.0693173463632775,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.79603958980877,
+    "abs_height_m": 1.1607419026610586,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.3802125364412166,
+    "abs_height_m": 1.341623151572838,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.827010414296767,
+    "abs_height_m": 1.5641272025131716,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_1_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.7037839342914936,
+    "abs_height_m": 1.5818007310494338,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.263643200280984,
+    "abs_height_m": 2.917923303999217,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.017639446547427,
+    "abs_height_m": 2.338508558516768,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.9341253242354854,
+    "abs_height_m": 2.453403987096914,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_3_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 10.603870107678976,
+    "abs_height_m": 3.4648700534195935,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_3",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.9775418067187128,
+    "abs_height_m": 4.800498887619694,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.6213232423342153,
+    "abs_height_m": 2.3217513513756174,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.604272771491775,
+    "abs_height_m": 0.5459356212649222,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.17442749383110803,
+    "abs_height_m": 0.020014642503783264,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.5637281831865484,
+    "abs_height_m": 0.4769716331067748,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.6881971315016355,
+    "abs_height_m": 0.519854634564588,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.2180697000686904,
+    "abs_height_m": 1.3560438652141453,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.542709431959498,
+    "abs_height_m": 0.7766337228883842,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.782023807402515,
+    "abs_height_m": 0.808265988608694,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_3_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 1.7670539461906327,
+    "abs_height_m": 0.8414017943272221,
+    "branch": null,
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_3",
+    "image": "IMG_3924",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_4",
+    "image": "IMG_3924",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3924__trees_1_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 5.064697774788679,
+    "abs_height_m": 11.09619729411664,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3924__trees_2_3_4",
+    "image": "IMG_3924",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_3",
+    "image": "IMG_3925",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_4",
+    "image": "IMG_3925",
+    "accepted": false,
+    "horizontal_m": null,
+    "abs_height_m": null,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3925__trees_1_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 4.776207370095608,
+    "abs_height_m": 13.767154092649328,
+    "branch": null,
+    "label": "baseline_fallback"
+   },
+   {
+    "case": "IMG_3925__trees_2_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.7653434033285729,
+    "abs_height_m": 5.800925242583647,
+    "branch": null,
+    "label": "baseline_fallback"
+   }
+  ],
+  "c_up": [
+   {
+    "case": "IMG20261021165213__trees_1_2_3",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.430408371176876,
+    "abs_height_m": 0.9178484185817251,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 11.435835020846818,
+    "abs_height_m": 0.483382264704904,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.957665860083786,
+    "abs_height_m": 0.2657860577954061,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.857539532444874,
+    "abs_height_m": 0.44669752309478383,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.70508947065037,
+    "abs_height_m": 0.12234011945965761,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.842255672935748,
+    "abs_height_m": 0.16973072577295412,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 2.2128837048793453,
+    "abs_height_m": 0.39672895655387563,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.230232854443343,
+    "abs_height_m": 0.21828550195388452,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.2678474671808955,
+    "abs_height_m": 0.2716684093310917,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_3_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.099901097943009,
+    "abs_height_m": 0.12589832997170447,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_3",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 7.014458565897974,
+    "abs_height_m": 1.367946864191648,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.4376792483911744,
+    "abs_height_m": 1.2373233748410382,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 10.609001197939735,
+    "abs_height_m": 1.0810823077063372,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.021469955657889,
+    "abs_height_m": 1.2838567199968427,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.14225460831684,
+    "abs_height_m": 1.0642255184616722,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.3505619804521185,
+    "abs_height_m": 1.032548910981479,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.9029098534670283,
+    "abs_height_m": 1.4997478887070805,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.703458088860018,
+    "abs_height_m": 1.3153058188043563,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.874164515769656,
+    "abs_height_m": 1.3507550319760284,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_3_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.0239835618148243,
+    "abs_height_m": 1.2716666993301349,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_3",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.0749538543301924,
+    "abs_height_m": 1.4315766202846678,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 2.172265451974812,
+    "abs_height_m": 1.1290663321178531,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.612540021368407,
+    "abs_height_m": 1.1317709344022795,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_2_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 3.08359112834817,
+    "abs_height_m": 1.5395685049009007,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_3",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 9.04509352695055,
+    "abs_height_m": 0.4944695771351455,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 4.466524092624443,
+    "abs_height_m": 0.07589942372012892,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 5.126594600332678,
+    "abs_height_m": 0.18952278157793678,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_2_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 3.0345447572517057,
+    "abs_height_m": 0.16912329062720133,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_3",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.3754109205494527,
+    "abs_height_m": 1.1058042398266181,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 4.959185488753341,
+    "abs_height_m": 0.9894450359177878,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 2.9739311487323237,
+    "abs_height_m": 0.6657312745985582,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.440681937328963,
+    "abs_height_m": 1.0334085083188302,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.0296666625207314,
+    "abs_height_m": 0.6832967897881481,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.431452101241092,
+    "abs_height_m": 0.7290954526186653,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 5.270007675251893,
+    "abs_height_m": 1.2257308987555575,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.110898587983442,
+    "abs_height_m": 0.8381046990883458,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.170051406490304,
+    "abs_height_m": 0.7529400842489409,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_3_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.437812371035766,
+    "abs_height_m": 0.3430546785011419,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_3",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.6905585191977348,
+    "abs_height_m": 0.7027051116729695,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.3205464240896867,
+    "abs_height_m": 0.6941539671879635,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.091667608882184,
+    "abs_height_m": 0.8271850853325677,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.890551908350964,
+    "abs_height_m": 0.6668394733008913,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.5902042664865244,
+    "abs_height_m": 0.7767815415426877,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.343833340673117,
+    "abs_height_m": 0.7532595316251207,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.332194280775761,
+    "abs_height_m": 1.1725227346257263,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 7.477385910261238,
+    "abs_height_m": 1.4984021608331002,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.321017093000639,
+    "abs_height_m": 0.9546378661048429,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_3_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.985252897352292,
+    "abs_height_m": 1.2698188326973092,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_3",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.6037026504991803,
+    "abs_height_m": 0.5679898147494775,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 5.180538348145904,
+    "abs_height_m": 0.23594903560398883,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 2.798712992477693,
+    "abs_height_m": 0.5082321073347043,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_2_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 3.6393992779051265,
+    "abs_height_m": 0.8727649681538647,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_3",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 0.8740093222990636,
+    "abs_height_m": 1.257995593166541,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 1.6958860963359204,
+    "abs_height_m": 1.2420735931343803,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.959485983461574,
+    "abs_height_m": 1.4974614392314152,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.644884974745605,
+    "abs_height_m": 1.2327719707613252,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.4698689553037703,
+    "abs_height_m": 1.4527212102637375,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.181522478387946,
+    "abs_height_m": 1.3913799702049818,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.978960471071242,
+    "abs_height_m": 1.6102671752353093,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 5.311857889406347,
+    "abs_height_m": 1.9005431630538272,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.374416772591216,
+    "abs_height_m": 1.7119048458708814,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_3_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.171537447194428,
+    "abs_height_m": 1.811753173858234,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_3",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.923002850132277,
+    "abs_height_m": 0.5825922664021466,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.567408109394098,
+    "abs_height_m": 0.6323717075937676,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.303947405473585,
+    "abs_height_m": 0.33252529872724246,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.490566437883235,
+    "abs_height_m": 0.6384425386565624,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.6116205757876876,
+    "abs_height_m": 0.3565589696448832,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.4178099126147696,
+    "abs_height_m": 0.43221040061701643,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.412205511310268,
+    "abs_height_m": 0.7330672028498313,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 1.7803023267636355,
+    "abs_height_m": 0.19906086919312038,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4874842811296443,
+    "abs_height_m": 0.287670384023583,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_3_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4040230236601743,
+    "abs_height_m": 0.029879605104843776,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_3",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.221102491900009,
+    "abs_height_m": 0.6454806065177667,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.991249219903245,
+    "abs_height_m": 0.1835659055111556,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.388631203843039,
+    "abs_height_m": 0.5326938536178076,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.8068668447309255,
+    "abs_height_m": 0.2749964154640576,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.435088894644321,
+    "abs_height_m": 0.4268423225145792,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.136951781261659,
+    "abs_height_m": 0.27646565991994976,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.805593609558975,
+    "abs_height_m": 0.13623929016434033,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.17015966137022,
+    "abs_height_m": 1.0024035861675795,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.936813624047941,
+    "abs_height_m": 0.7454549058575193,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_3_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 10.514333855466313,
+    "abs_height_m": 2.2510079003057815,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_3",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.803311639668258,
+    "abs_height_m": 0.6383500743442578,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.985426121799683,
+    "abs_height_m": 0.7207820270582506,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.655008833412291,
+    "abs_height_m": 0.9647531611919291,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.9528170159472302,
+    "abs_height_m": 0.7246612425347099,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.291376572901591,
+    "abs_height_m": 0.9445270495068705,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.234705639329173,
+    "abs_height_m": 0.8945261469015726,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.24903321746757,
+    "abs_height_m": 1.202991822451411,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 8.11515212469874,
+    "abs_height_m": 1.672077257401174,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.725021996122079,
+    "abs_height_m": 1.1112641467974367,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_3_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.977356515723784,
+    "abs_height_m": 1.5100424962812156,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_3",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.8803898410846459,
+    "abs_height_m": 2.752549164166725,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.3410259208999276,
+    "abs_height_m": 2.771327180358888,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.822411246239095,
+    "abs_height_m": 2.6145752022797435,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 1.0897567529957515,
+    "abs_height_m": 2.75697387162929,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.6357362892177747,
+    "abs_height_m": 2.600370370516469,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.8192719035539953,
+    "abs_height_m": 2.5813971671255054,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.263643200280984,
+    "abs_height_m": 2.917923303999217,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.017639446547427,
+    "abs_height_m": 2.338508558516768,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.9341253242354854,
+    "abs_height_m": 2.453403987096914,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_3_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 5.774738591279361,
+    "abs_height_m": 2.4158407606060326,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_3",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.748365611049157,
+    "abs_height_m": 0.8358253371827846,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.6213232423342153,
+    "abs_height_m": 2.3217513513756174,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.604272771491775,
+    "abs_height_m": 0.5459356212649222,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.17442749383110803,
+    "abs_height_m": 0.020014642503783264,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.5637281831865484,
+    "abs_height_m": 0.4769716331067748,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.6881971315016355,
+    "abs_height_m": 0.519854634564588,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.2180697000686904,
+    "abs_height_m": 1.3560438652141453,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.542709431959498,
+    "abs_height_m": 0.7766337228883842,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.782023807402515,
+    "abs_height_m": 0.808265988608694,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_3_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 1.7670539461906327,
+    "abs_height_m": 0.8414017943272221,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_3",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.7411214431813604,
+    "abs_height_m": 0.9388687906827986,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.0579819494385425,
+    "abs_height_m": 0.17366768724610893,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.1220938879366997,
+    "abs_height_m": 0.3972775323583484,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_2_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.851710849860042,
+    "abs_height_m": 0.3816159162253232,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_3",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.679525154369644,
+    "abs_height_m": 1.0716973726864314,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.7755969094120119,
+    "abs_height_m": 0.22479590151164608,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.8820698339343054,
+    "abs_height_m": 0.48285803584029985,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_2_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.7907743121554058,
+    "abs_height_m": 0.29957610140282753,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   }
+  ],
+  "d_guarded": [
+   {
+    "case": "IMG20261021165213__trees_1_2_3",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.430408371176876,
+    "abs_height_m": 0.9178484185817251,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.668331583910219,
+    "abs_height_m": 0.29003875291830283,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 6.038676165398023,
+    "abs_height_m": 0.02301851148962264,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.857539532444874,
+    "abs_height_m": 0.44669752309478383,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.70508947065037,
+    "abs_height_m": 0.12234011945965761,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.842255672935748,
+    "abs_height_m": 0.16973072577295412,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 2.2128837048793453,
+    "abs_height_m": 0.39672895655387563,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.230232854443343,
+    "abs_height_m": 0.21828550195388452,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.2678474671808955,
+    "abs_height_m": 0.2716684093310917,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_3_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.099901097943009,
+    "abs_height_m": 0.12589832997170447,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_3",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 7.014458565897974,
+    "abs_height_m": 1.367946864191648,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.4376792483911744,
+    "abs_height_m": 1.2373233748410382,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 10.609001197939735,
+    "abs_height_m": 1.0810823077063372,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.021469955657889,
+    "abs_height_m": 1.2838567199968427,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.14225460831684,
+    "abs_height_m": 1.0642255184616722,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.3505619804521185,
+    "abs_height_m": 1.032548910981479,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.9029098534670283,
+    "abs_height_m": 1.4997478887070805,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.703458088860018,
+    "abs_height_m": 1.3153058188043563,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.874164515769656,
+    "abs_height_m": 1.3507550319760284,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_3_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.0239835618148243,
+    "abs_height_m": 1.2716666993301349,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_3",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.0749538543301924,
+    "abs_height_m": 1.4315766202846678,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 2.172265451974812,
+    "abs_height_m": 1.1290663321178531,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.612540021368407,
+    "abs_height_m": 1.1317709344022795,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_2_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 3.08359112834817,
+    "abs_height_m": 1.5395685049009007,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_3",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 9.04509352695055,
+    "abs_height_m": 0.4944695771351455,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 4.466524092624443,
+    "abs_height_m": 0.07589942372012892,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 5.126594600332678,
+    "abs_height_m": 0.18952278157793678,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_2_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 3.0345447572517057,
+    "abs_height_m": 0.16912329062720133,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_3",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.3754109205494527,
+    "abs_height_m": 1.1058042398266181,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 4.959185488753341,
+    "abs_height_m": 0.9894450359177878,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 2.9739311487323237,
+    "abs_height_m": 0.6657312745985582,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.440681937328963,
+    "abs_height_m": 1.0334085083188302,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.0296666625207314,
+    "abs_height_m": 0.6832967897881481,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.431452101241092,
+    "abs_height_m": 0.7290954526186653,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 5.270007675251893,
+    "abs_height_m": 1.2257308987555575,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.110898587983442,
+    "abs_height_m": 0.8381046990883458,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.170051406490304,
+    "abs_height_m": 0.7529400842489409,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_3_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.437812371035766,
+    "abs_height_m": 0.3430546785011419,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_3",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.6905585191977348,
+    "abs_height_m": 0.7027051116729695,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.3205464240896867,
+    "abs_height_m": 0.6941539671879635,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.091667608882184,
+    "abs_height_m": 0.8271850853325677,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.890551908350964,
+    "abs_height_m": 0.6668394733008913,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.5902042664865244,
+    "abs_height_m": 0.7767815415426877,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.343833340673117,
+    "abs_height_m": 0.7532595316251207,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.332194280775761,
+    "abs_height_m": 1.1725227346257263,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 7.477385910261238,
+    "abs_height_m": 1.4984021608331002,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.321017093000639,
+    "abs_height_m": 0.9546378661048429,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_3_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.985252897352292,
+    "abs_height_m": 1.2698188326973092,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_3",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.6037026504991803,
+    "abs_height_m": 0.5679898147494775,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 5.180538348145904,
+    "abs_height_m": 0.23594903560398883,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 2.798712992477693,
+    "abs_height_m": 0.5082321073347043,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_2_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 3.6393992779051265,
+    "abs_height_m": 0.8727649681538647,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_3",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 0.8740093222990636,
+    "abs_height_m": 1.257995593166541,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 1.6958860963359204,
+    "abs_height_m": 1.2420735931343803,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.959485983461574,
+    "abs_height_m": 1.4974614392314152,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.644884974745605,
+    "abs_height_m": 1.2327719707613252,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.4698689553037703,
+    "abs_height_m": 1.4527212102637375,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.181522478387946,
+    "abs_height_m": 1.3913799702049818,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.978960471071242,
+    "abs_height_m": 1.6102671752353093,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 5.311857889406347,
+    "abs_height_m": 1.9005431630538272,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.374416772591216,
+    "abs_height_m": 1.7119048458708814,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_3_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.171537447194428,
+    "abs_height_m": 1.811753173858234,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_3",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.923002850132277,
+    "abs_height_m": 0.5825922664021466,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.567408109394098,
+    "abs_height_m": 0.6323717075937676,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.303947405473585,
+    "abs_height_m": 0.33252529872724246,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.490566437883235,
+    "abs_height_m": 0.6384425386565624,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.6116205757876876,
+    "abs_height_m": 0.3565589696448832,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.4178099126147696,
+    "abs_height_m": 0.43221040061701643,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.412205511310268,
+    "abs_height_m": 0.7330672028498313,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 1.7803023267636355,
+    "abs_height_m": 0.19906086919312038,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4874842811296443,
+    "abs_height_m": 0.287670384023583,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_3_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4040230236601743,
+    "abs_height_m": 0.029879605104843776,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_3",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.221102491900009,
+    "abs_height_m": 0.6454806065177667,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.991249219903245,
+    "abs_height_m": 0.1835659055111556,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.388631203843039,
+    "abs_height_m": 0.5326938536178076,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.8068668447309255,
+    "abs_height_m": 0.2749964154640576,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.435088894644321,
+    "abs_height_m": 0.4268423225145792,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.136951781261659,
+    "abs_height_m": 0.27646565991994976,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.805593609558975,
+    "abs_height_m": 0.13623929016434033,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.17015966137022,
+    "abs_height_m": 1.0024035861675795,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.936813624047941,
+    "abs_height_m": 0.7454549058575193,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_3_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 10.514333855466313,
+    "abs_height_m": 2.2510079003057815,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_3",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.803311639668258,
+    "abs_height_m": 0.6383500743442578,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.985426121799683,
+    "abs_height_m": 0.7207820270582506,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.655008833412291,
+    "abs_height_m": 0.9647531611919291,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.9528170159472302,
+    "abs_height_m": 0.7246612425347099,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.291376572901591,
+    "abs_height_m": 0.9445270495068705,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.234705639329173,
+    "abs_height_m": 0.8945261469015726,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.24903321746757,
+    "abs_height_m": 1.202991822451411,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 8.11515212469874,
+    "abs_height_m": 1.672077257401174,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.725021996122079,
+    "abs_height_m": 1.1112641467974367,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_3_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.977356515723784,
+    "abs_height_m": 1.5100424962812156,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_3",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.8803898410846459,
+    "abs_height_m": 2.752549164166725,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.3410259208999276,
+    "abs_height_m": 2.771327180358888,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.822411246239095,
+    "abs_height_m": 2.6145752022797435,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 1.0897567529957515,
+    "abs_height_m": 2.75697387162929,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.6357362892177747,
+    "abs_height_m": 2.600370370516469,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.8192719035539953,
+    "abs_height_m": 2.5813971671255054,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.263643200280984,
+    "abs_height_m": 2.917923303999217,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.017639446547427,
+    "abs_height_m": 2.338508558516768,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.9341253242354854,
+    "abs_height_m": 2.453403987096914,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_3_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 5.774738591279361,
+    "abs_height_m": 2.4158407606060326,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_3",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.748365611049157,
+    "abs_height_m": 0.8358253371827846,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.531001918445069,
+    "abs_height_m": 0.6623102046977536,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.604272771491775,
+    "abs_height_m": 0.5459356212649222,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.56854980045644,
+    "abs_height_m": 0.6935624542020342,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.5637281831865484,
+    "abs_height_m": 0.4769716331067748,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.6881971315016355,
+    "abs_height_m": 0.519854634564588,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.2180697000686904,
+    "abs_height_m": 1.3560438652141453,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.542709431959498,
+    "abs_height_m": 0.7766337228883842,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.782023807402515,
+    "abs_height_m": 0.808265988608694,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_3_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 1.7670539461906327,
+    "abs_height_m": 0.8414017943272221,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_3",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.7411214431813604,
+    "abs_height_m": 0.9388687906827986,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.0579819494385425,
+    "abs_height_m": 0.17366768724610893,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.1220938879366997,
+    "abs_height_m": 0.3972775323583484,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_2_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.851710849860042,
+    "abs_height_m": 0.3816159162253232,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_3",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.679525154369644,
+    "abs_height_m": 1.0716973726864314,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.7755969094120119,
+    "abs_height_m": 0.22479590151164608,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.8820698339343054,
+    "abs_height_m": 0.48285803584029985,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_2_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.7907743121554058,
+    "abs_height_m": 0.29957610140282753,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   }
+  ],
+  "e_full": [
+   {
+    "case": "IMG20261021165213__trees_1_2_3",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 10.430408371176876,
+    "abs_height_m": 0.9178484185817251,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.668331583910219,
+    "abs_height_m": 0.29003875291830283,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_2_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 6.038676165398023,
+    "abs_height_m": 0.02301851148962264,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.857539532444874,
+    "abs_height_m": 0.44669752309478383,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.70508947065037,
+    "abs_height_m": 0.12234011945965761,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_1_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.842255672935748,
+    "abs_height_m": 0.16973072577295412,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_4",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 2.2128837048793453,
+    "abs_height_m": 0.39672895655387563,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_3_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 4.230232854443343,
+    "abs_height_m": 0.21828550195388452,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_2_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 3.533272553164843,
+    "abs_height_m": 0.5318572477422183,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165213__trees_3_4_5",
+    "image": "IMG20261021165213",
+    "accepted": true,
+    "horizontal_m": 5.099901097943009,
+    "abs_height_m": 0.12589832997170447,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_3",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 7.014458565902974,
+    "abs_height_m": 1.3679468641920138,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.437679248389425,
+    "abs_height_m": 1.2373233748409511,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_2_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 10.609001271134133,
+    "abs_height_m": 1.081082307581303,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 8.021469955657889,
+    "abs_height_m": 1.2838567199968427,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.14225460831684,
+    "abs_height_m": 1.0642255184616722,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_1_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 6.3505619804521185,
+    "abs_height_m": 1.032548910981479,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_4",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.9029098534670283,
+    "abs_height_m": 1.4997478887070805,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_3_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.703458088860018,
+    "abs_height_m": 1.3153058188043563,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_2_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 2.874164515769656,
+    "abs_height_m": 1.3507550319760284,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261021165232__trees_3_4_5",
+    "image": "IMG20261021165232",
+    "accepted": true,
+    "horizontal_m": 1.9399683890665322,
+    "abs_height_m": 1.301060495663462,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_3",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.0749538543301924,
+    "abs_height_m": 1.4315766202846678,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_2_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 2.172265451974812,
+    "abs_height_m": 1.1290663321178531,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121059__trees_1_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 1.6125401140066038,
+    "abs_height_m": 1.1317709259076825,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121059__trees_2_3_4",
+    "image": "IMG20261023121059",
+    "accepted": true,
+    "horizontal_m": 3.083591128347567,
+    "abs_height_m": 1.5395685049008705,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_3",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 9.04509352695072,
+    "abs_height_m": 0.4944695771351473,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_2_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 4.466524092624443,
+    "abs_height_m": 0.07589942372012892,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_1_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 5.126594600332678,
+    "abs_height_m": 0.18952278157793678,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121101__trees_2_3_4",
+    "image": "IMG20261023121101",
+    "accepted": true,
+    "horizontal_m": 3.0345447572517057,
+    "abs_height_m": 0.16912329062720133,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_3",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.3754109205494527,
+    "abs_height_m": 1.1058042398266181,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 4.959185488753341,
+    "abs_height_m": 0.9894450359177878,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_2_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 2.9739311487323237,
+    "abs_height_m": 0.6657312745985582,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.440681937328981,
+    "abs_height_m": 1.0334085083188302,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.0296666625207314,
+    "abs_height_m": 0.6832967897881481,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_1_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.431452101241092,
+    "abs_height_m": 0.7290954526186653,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_4",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 5.2700076752512155,
+    "abs_height_m": 1.2257308987555753,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_3_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 1.1108985879837074,
+    "abs_height_m": 0.8381046990883405,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121107__trees_2_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 3.170051406490304,
+    "abs_height_m": 0.7529400842489409,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121107__trees_3_4_5",
+    "image": "IMG20261023121107",
+    "accepted": true,
+    "horizontal_m": 6.437812371035766,
+    "abs_height_m": 0.3430546785011419,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_3",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 1.6905585191977348,
+    "abs_height_m": 0.7027051116729695,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.3205464240896867,
+    "abs_height_m": 0.6941539671879635,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_2_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.091667608882184,
+    "abs_height_m": 0.8271850853325677,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 2.890551908350964,
+    "abs_height_m": 0.6668394733008913,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.5902042664865244,
+    "abs_height_m": 0.7767815415426877,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_1_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.343833340673117,
+    "abs_height_m": 0.7532595316251207,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_4",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.332194280776707,
+    "abs_height_m": 1.1725227346257707,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_3_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 7.477385910260741,
+    "abs_height_m": 1.498402160833061,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121109__trees_2_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 3.321017093000639,
+    "abs_height_m": 0.9546378661048429,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121109__trees_3_4_5",
+    "image": "IMG20261023121109",
+    "accepted": true,
+    "horizontal_m": 5.98525289735136,
+    "abs_height_m": 1.2698188326972915,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_3",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 1.6037026504991803,
+    "abs_height_m": 0.5679898147494775,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_2_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 5.180538348145904,
+    "abs_height_m": 0.23594903560398883,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121116__trees_1_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 2.798712992477099,
+    "abs_height_m": 0.5082321073347824,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121116__trees_2_3_4",
+    "image": "IMG20261023121116",
+    "accepted": true,
+    "horizontal_m": 3.6393992779071622,
+    "abs_height_m": 0.8727649681539713,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_3",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 0.8740093222990636,
+    "abs_height_m": 1.257995593166541,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 1.6958860963359204,
+    "abs_height_m": 1.2420735931343803,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_2_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.959485983461574,
+    "abs_height_m": 1.4974614392314152,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.644884974745605,
+    "abs_height_m": 1.2327719707613252,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.4698689553037703,
+    "abs_height_m": 1.4527212102637375,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_1_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 3.181522478387946,
+    "abs_height_m": 1.3913799702049818,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_4",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 2.9789604710699327,
+    "abs_height_m": 1.6102671752352382,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_3_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 5.311857889405643,
+    "abs_height_m": 1.9005431630537917,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_2_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.3744167725925704,
+    "abs_height_m": 1.7119048458709756,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121119__trees_3_4_5",
+    "image": "IMG20261023121119",
+    "accepted": true,
+    "horizontal_m": 4.171537447192041,
+    "abs_height_m": 1.8117531738580368,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_3",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.9158283857959955,
+    "abs_height_m": 0.5832531272122097,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.567408109394098,
+    "abs_height_m": 0.6323717075937676,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_2_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.303947405473585,
+    "abs_height_m": 0.33252529872724246,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 5.490566437883235,
+    "abs_height_m": 0.6384425386565624,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.6116205757876876,
+    "abs_height_m": 0.3565589696448832,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_1_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 3.4178099126147696,
+    "abs_height_m": 0.43221040061701643,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_4",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 4.4122055113089,
+    "abs_height_m": 0.7330672028499414,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_3_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 1.7803023267636355,
+    "abs_height_m": 0.19906086919312038,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_2_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4874842811296443,
+    "abs_height_m": 0.287670384023583,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121124__trees_3_4_5",
+    "image": "IMG20261023121124",
+    "accepted": true,
+    "horizontal_m": 2.4040230236601743,
+    "abs_height_m": 0.029879605104843776,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_3",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.221102451386196,
+    "abs_height_m": 0.6454806069654655,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.991249219903245,
+    "abs_height_m": 0.1835659055111556,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_2_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.388631203843039,
+    "abs_height_m": 0.5326938536178076,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 5.8068668447309255,
+    "abs_height_m": 0.2749964154640576,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 7.435088894644321,
+    "abs_height_m": 0.4268423225145792,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_1_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.136951781263902,
+    "abs_height_m": 0.27646565991986805,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_4",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.805593609558975,
+    "abs_height_m": 0.13623929016434033,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_3_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 9.17015966137022,
+    "abs_height_m": 1.0024035861675795,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121127__trees_2_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 4.936813624047093,
+    "abs_height_m": 0.7454549058574997,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121127__trees_3_4_5",
+    "image": "IMG20261023121127",
+    "accepted": true,
+    "horizontal_m": 10.514333855466214,
+    "abs_height_m": 2.2510079003056482,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_3",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.803311639668258,
+    "abs_height_m": 0.6383500743442578,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 2.985426121799683,
+    "abs_height_m": 0.7207820270582506,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_2_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.655008833412291,
+    "abs_height_m": 0.9647531611919291,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.9528170159472302,
+    "abs_height_m": 0.7246612425347099,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.291376572901591,
+    "abs_height_m": 0.9445270495068705,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_1_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.234705639329173,
+    "abs_height_m": 0.8945261469015726,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_4",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 4.249033217465642,
+    "abs_height_m": 1.2029918224513274,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_3_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 8.115152124698657,
+    "abs_height_m": 1.6720772574011722,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG20261023121201__trees_2_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 3.725021996122079,
+    "abs_height_m": 1.1112641467974367,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG20261023121201__trees_3_4_5",
+    "image": "IMG20261023121201",
+    "accepted": true,
+    "horizontal_m": 6.977356515725618,
+    "abs_height_m": 1.5100424962813257,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_3",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 0.8803898410917568,
+    "abs_height_m": 2.752549164167071,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.341025920900585,
+    "abs_height_m": 2.7713271803589077,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_2_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.822411246237306,
+    "abs_height_m": 2.6145752022797684,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 1.0897567529990708,
+    "abs_height_m": 2.7569738716293877,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.635736289216412,
+    "abs_height_m": 2.6003703705164245,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_1_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.8192719035524583,
+    "abs_height_m": 2.5813971671254947,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_4",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 4.263643200280984,
+    "abs_height_m": 2.917923303999217,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_3_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 3.017639446547427,
+    "abs_height_m": 2.338508558516768,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_2_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 2.9341253242354854,
+    "abs_height_m": 2.453403987096914,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3645__trees_3_4_5",
+    "image": "IMG_3645",
+    "accepted": true,
+    "horizontal_m": 5.774738591287117,
+    "abs_height_m": 2.4158407606053682,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_3",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 0.7483656110490217,
+    "abs_height_m": 0.8358253371827615,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.531001918445069,
+    "abs_height_m": 0.6623102046977536,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_2_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.604272771491775,
+    "abs_height_m": 0.5459356212649222,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 4.56854980045644,
+    "abs_height_m": 0.6935624542020342,
+    "branch": "existing_joint_candidate_with_noise_budget",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.5637281831865484,
+    "abs_height_m": 0.4769716331067748,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_1_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.6881971315016355,
+    "abs_height_m": 0.519854634564588,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_4",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 3.2180697000686904,
+    "abs_height_m": 1.3560438652141453,
+    "branch": "original_camera_origin",
+    "label": "raw_depth_pro"
+   },
+   {
+    "case": "IMG_3646__trees_2_3_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.542709431959498,
+    "abs_height_m": 0.7766337228883842,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_2_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 2.782023807402515,
+    "abs_height_m": 0.808265988608694,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3646__trees_3_4_5",
+    "image": "IMG_3646",
+    "accepted": true,
+    "horizontal_m": 1.7670539461906327,
+    "abs_height_m": 0.8414017943272221,
+    "branch": "original_camera_origin",
+    "label": "joint_original"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_3",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.741121443181303,
+    "abs_height_m": 0.9388687906827666,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_2_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.0579819494380238,
+    "abs_height_m": 0.17366768724598103,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_1_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.1220938879361635,
+    "abs_height_m": 0.39727753235822405,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3924__trees_2_3_4",
+    "image": "IMG_3924",
+    "accepted": true,
+    "horizontal_m": 1.85171084986132,
+    "abs_height_m": 0.38161591622464464,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_3",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.6795251543696512,
+    "abs_height_m": 1.0716973726864403,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_2_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.7755969094106621,
+    "abs_height_m": 0.22479590151125528,
+    "branch": "image_up_augmented_svd",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_1_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 0.8820698339316153,
+    "abs_height_m": 0.48285803583972076,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   },
+   {
+    "case": "IMG_3925__trees_2_3_4",
+    "image": "IMG_3925",
+    "accepted": true,
+    "horizontal_m": 1.7907743121551047,
+    "abs_height_m": 0.299576101403062,
+    "branch": "image_up_augmented_svd_low_confidence",
+    "label": "image_up_augmented_svd_bounded_depth"
+   }
+  ]
+ }
+}

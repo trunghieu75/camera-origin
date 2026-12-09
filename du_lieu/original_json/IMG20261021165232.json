@@ -1,0 +1,99 @@
+{
+  "image": "IMG20261021165232.jpg",
+  "camera_height_m": 12.92,
+  "camera_height_note": "h = 12.92 + 1.95 = 14.87m",
+  "camera_focal_px": 6215.0,
+  "camera_focal_source": {
+    "method": "oppo_reno13_5g_f18_reference",
+    "device": "OPPO Reno13 5G",
+    "aperture": "F1.8",
+    "reference_focal_px": 6215.0,
+    "image_size_wh": [
+      8192,
+      6144
+    ],
+    "horizontal_fov_deg": 66.7738
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "Bồn 1 (Bán nguyệt góc trái ven hồ)",
+      "pixel": [
+        2740.0,
+        4196.0
+      ],
+      "gps": [
+        21.00409520688581,
+        105.8430891237966,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "Bồn 2 (Bán nguyệt thứ 2 ven hồ)",
+      "pixel": [
+        4215.0,
+        3998.0
+      ],
+      "gps": [
+        21.0042786,
+        105.8430952,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "Bồn 3 (Bán nguyệt thứ 3 ven hồ)",
+      "pixel": [
+        5495.0,
+        3950.0
+      ],
+      "gps": [
+        21.00441884712776,
+        105.84315752011592,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Bồn 4 (Bán nguyệt thứ 4 ven hồ)",
+      "pixel": [
+        6062.0,
+        4007.0
+      ],
+      "gps": [
+        21.0044352,
+        105.8432354,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_5",
+      "description": "Bồn 5 (Bán nguyệt thứ 5 trước Alumni)",
+      "pixel": [
+        7678.0,
+        4296.0
+      ],
+      "gps": [
+        21.00441133517663,
+        105.84343579927338,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003884646696555,
+    "longitude": 105.84375400309402,
+    "height": 12.92,
+    "description": "Camera tham chiếu tòa D9 (h = 12.92 + 1.95 = 14.87m)"
+  },
+  "reference_height_note": "camera_height_m va ground_truth_gps.height dat 12.92 m theo thong nhat ngay 18/11/2026 (file goc: 14.87 m)",
+  "best3_known": {
+    "trees_1based": [
+      1,
+      2,
+      3
+    ],
+    "note": "Chi tham khao: bo 3 cay co sai so nho nhat trong cac lan da chay (chon theo sai so da biet). Khong xoa cay nao."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "image_count": 120,
+  "model_load_count": 1,
+  "request_path": "fast",
+  "fresh_neural_inference_per_image": true,
+  "neural_outputs_reused_between_images": false,
+  "depth_cache_used": false,
+  "camera_reference_used": false,
+  "camera_height_input_m": null,
+  "GPU_used": false,
+  "cpu_threads": 4,
+  "actual_Pi5": true,
+  "policy": "Exact grouped FC2 + original guarded + V3 nonincreasing quality selector (unchanged)",
+  "conv_transpose": "fp32_gemm_rounding_level",
+  "activation_quantisation": "native_bit_identical",
+  "sdot_kernel": "v2_bit_identical"
+}

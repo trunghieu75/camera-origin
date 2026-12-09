@@ -1,0 +1,61 @@
+{
+ "image": "../anh/IMG20261021165232.jpg",
+ "camera_focal_px": 6215.0,
+ "camera_focal_source": {
+  "method": "oppo_reno13_5g_f18_reference",
+  "device": "OPPO Reno13 5G",
+  "aperture": "F1.8",
+  "reference_focal_px": 6215.0,
+  "image_size_wh": [
+   8192,
+   6144
+  ],
+  "horizontal_fov_deg": 66.7738
+ },
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "description": "Bồn 1 (Bán nguyệt góc trái ven hồ)",
+   "pixel": [
+    2740.0,
+    4196.0
+   ],
+   "gps": [
+    21.00409520688581,
+    105.8430891237966,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_2",
+   "description": "Bồn 2 (Bán nguyệt thứ 2 ven hồ)",
+   "pixel": [
+    4215.0,
+    3998.0
+   ],
+   "gps": [
+    21.0042786,
+    105.8430952,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_3",
+   "description": "Bồn 3 (Bán nguyệt thứ 3 ven hồ)",
+   "pixel": [
+    5495.0,
+    3950.0
+   ],
+   "gps": [
+    21.00441884712776,
+    105.84315752011592,
+    0.0
+   ]
+  }
+ ],
+ "pixel_resolution": [
+  8192,
+  6144
+ ],
+ "pixel_coordinate_system": "exif_oriented"
+}

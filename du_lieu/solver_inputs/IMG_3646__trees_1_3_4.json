@@ -1,0 +1,63 @@
+{
+ "image": "../anh/IMG_3646_cpuRGB.png",
+ "camera_focal_px": 3000.0,
+ "camera_focal_source": {
+  "method": "datasheet",
+  "device": "Apple iPhone 14",
+  "camera_module": "Main camera 26mm f/1.5",
+  "focal_length_mm": 5.7,
+  "sensor_pixel_pitch_um": 1.9,
+  "image_size_wh": [
+   4032,
+   3024
+  ],
+  "formula": "5.7mm / 1.9um = 3000.0 px"
+ },
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "description": "Bồn 1 (Gốc cây bồn bán nguyệt góc trái ven hồ)",
+   "pixel": [
+    798.0,
+    2372.0
+   ],
+   "gps": [
+    21.00409520688581,
+    105.8430891237966,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_3",
+   "description": "Bồn 3 (Gốc cây bồn bán nguyệt thứ 3 ven hồ)",
+   "pixel": [
+    2192.0,
+    2228.0
+   ],
+   "gps": [
+    21.00441884712776,
+    105.84315752011592,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_4",
+   "description": "Bồn 4 (Gốc cây bồn bán nguyệt thứ 4 ven hồ)",
+   "pixel": [
+    2450.0,
+    2252.0
+   ],
+   "gps": [
+    21.0044352,
+    105.8432354,
+    0.0
+   ]
+  }
+ ],
+ "pixel_resolution": [
+  4032,
+  3024
+ ],
+ "pixel_coordinate_system": "exif_oriented",
+ "image_note": "PNG = pixel RGB của IMG_3646.HEIC giải mã trên laptop (pillow-heif 0.15), dùng cho cả laptop và Pi như lượt chạy 25/11/2026"
+}

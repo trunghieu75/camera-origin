@@ -1,0 +1,1806 @@
+{
+ "method": "OpenCV solveP3P (SOLVEPNP_P3P), in-front + upright + min reprojection, no height",
+ "opencv": "4.11.0",
+ "rows": [
+  {
+   "case": "IMG20261021165213__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     74.8851730216292,
+     37.32852623301369,
+     16.465920428638967
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     46.88282183097866,
+     -34.88123639153902,
+     10.588715640638192
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     61.46285708839847,
+     -30.46481091986992,
+     13.366303661331358
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     69.37105377407273,
+     -22.975177580895917,
+     12.6814277898196
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_1_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.96927460499882,
+     -24.847372687878142,
+     12.544116493810757
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     65.99039527653464,
+     -26.047136329580447,
+     12.665164611553195
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     69.77844257855023,
+     -38.993836837049315,
+     10.907225812982837
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     67.51448258505663,
+     -40.92387136535493,
+     11.015954119662158
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.40293940972971,
+     -43.10619257441177,
+     11.46619579277069
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165213__trees_3_4_5",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 0,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     71.86533321166695,
+     40.9165778830951,
+     15.15580636223946
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     44.68810084000085,
+     -35.15913914796411,
+     10.115224614941535
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     61.12365662128381,
+     -30.75242039006239,
+     13.371073559787233
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     69.1357414199066,
+     -23.072082935966904,
+     12.78201346830975
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_1_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     67.08458904743915,
+     -24.686852965079957,
+     12.571028160348428
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.25657386106363,
+     -25.729830807200372,
+     12.639954374308907
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     69.63726890923405,
+     -38.69457614658801,
+     10.990155691413676
+    ],
+    "roots_in_front": 1,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     67.6832522829375,
+     -40.40646025290599,
+     10.97800132415272
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.74887745958368,
+     -42.33729964094836,
+     11.318403072868662
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261021165232__trees_3_4_5",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 0,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121059__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -41.447983499928306,
+     -16.111015660494296,
+     9.460370165948929
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121059__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -42.59867929785134,
+     -17.110832493925802,
+     10.52909491578413
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121059__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -43.92731458614229,
+     -20.36406537231571,
+     12.441783153357918
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121059__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -49.93852814754365,
+     5.005720986803189,
+     9.430997089073141
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121101__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -25.410337835910468,
+     -13.159814117700869,
+     67.74592843158894
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121101__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -70.88469937935912,
+     -0.12299286240191876,
+     9.222145178237678
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121101__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -18.768893338870285,
+     15.927056946307738,
+     2.6030554884684216
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121101__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -54.75561651767809,
+     -45.493151870962514,
+     4.166254616910624
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -40.29634261893582,
+     -58.52556627546808,
+     6.919339442224773
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -64.63553437460476,
+     -31.012234456292873,
+     13.280735043697
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -65.6404567098242,
+     -19.9947627323887,
+     12.128047691260743
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -62.00982962770367,
+     -24.57797511809534,
+     20.60109859847828
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_1_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -62.5827852521034,
+     -13.90409595790716,
+     12.980161658401974
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -28.928941998212707,
+     8.318265402065775,
+     4.45213708325839
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_2_3_4",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 0,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -67.1942348056298,
+     2.5126290396563533,
+     15.213201972645223
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -14.652904687849318,
+     13.740550650029547,
+     1.8645794785817038
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121107__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -54.21671368340639,
+     -45.90464449091052,
+     3.0744062373792067
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -41.00674489949125,
+     -15.450205339242201,
+     8.61904028127208
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -42.86529211959787,
+     -17.123470456264734,
+     9.942828511695478
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -37.81360775919036,
+     -12.481645857803272,
+     7.958377475634715
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -44.983981751506974,
+     -22.484546115897817,
+     12.320332946206943
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_1_3_5",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 1,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -46.63658178921427,
+     -33.810732586653515,
+     15.212354881057479
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -40.10714895992418,
+     10.819442115999461,
+     6.152362462928354
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -61.12257695735031,
+     -17.32774656954784,
+     13.996669655394825
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -62.573573469851006,
+     -24.804610745178376,
+     17.232462975258407
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121109__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -43.27795408847723,
+     -13.550711310157517,
+     -58.741931103768685
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121116__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -40.7850655367117,
+     -15.962481139744606,
+     8.201913663411977
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121116__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -41.81228609594069,
+     -16.687634319898784,
+     9.65386620447517
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121116__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -42.798588042597174,
+     -19.3398550247966,
+     12.41736783617437
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121116__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -52.29761320000972,
+     1.5063775516595488,
+     12.886291448133168
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -39.77157072083374,
+     -14.377207296091493,
+     7.249050222507243
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -41.93967984919594,
+     -16.17495339755211,
+     8.79494010591102
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -35.49828969692198,
+     -10.748047189358164,
+     6.598798781661648
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -44.44600275276095,
+     -22.246016331401233,
+     11.831710942811446
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_1_3_5",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 1,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -46.12227351679304,
+     -36.257400091485025,
+     14.863550574540929
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -38.29455356266871,
+     10.96833735576784,
+     6.224050840537111
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -59.93416517200384,
+     -17.60286244905421,
+     14.742350923607335
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -61.53067786227096,
+     -26.14163151116517,
+     17.795077444884463
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121119__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -59.68252749611601,
+     -14.45989004851528,
+     -40.96578058208127
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -51.07085190300624,
+     4.259674419920401,
+     7.489074785216481
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -62.20567772675552,
+     -21.139870071194643,
+     12.329969376966416
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -61.00808868778161,
+     -12.132025109483301,
+     10.912111396959128
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -62.356811683003414,
+     -26.369497234163077,
+     16.863198706448646
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_1_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -62.468312228554296,
+     -14.841791946551243,
+     11.653539400479353
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -27.016230813687375,
+     8.077084631992328,
+     4.020984970481434
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_2_3_4",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 0,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -70.44287428802286,
+     -0.9996110033123848,
+     12.235799346356064
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -14.289853701290298,
+     13.545672411027663,
+     1.743604160826842
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121124__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -47.24386791416602,
+     -47.14918656936503,
+     2.4105280606811466
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_1_2_3",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 0,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -69.71593515604879,
+     -0.38952306041379003,
+     11.170606935833536
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -63.91849447839594,
+     11.056952705559809,
+     13.230488312568193
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -16.26099659549362,
+     14.47482733813828,
+     1.9818434677499914
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_1_3_5",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 1,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -74.6542110794132,
+     -37.166631009674,
+     8.364496638277478
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -48.865983043336854,
+     -46.75994798221838,
+     2.6278714987104657
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -75.43004970646747,
+     -17.55117124877946,
+     8.10823010119211
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -79.79225872441809,
+     2.4543966129315233,
+     12.961844312919414
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121127__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -77.71607684869826,
+     47.82666457833456,
+     20.80002518248091
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -40.022905551318914,
+     -14.595890881257237,
+     7.334710032045023
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -42.06113494197796,
+     -16.29524865793529,
+     8.82161276565771
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -35.45539569481236,
+     -10.720246413147368,
+     6.5662291287762695
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -44.418014885470825,
+     -21.976792540739506,
+     11.715698552263163
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_1_3_5",
+   "result": {
+    "pose_accepted": false,
+    "camera_enu_m": [
+     null,
+     null,
+     null
+    ],
+    "roots_in_front": 1,
+    "roots_upright": 0,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -46.140790258844326,
+     -36.948575690656234,
+     14.910484388111026
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -39.64616552618034,
+     10.547054153320383,
+     6.513312969242944
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -60.212976483880574,
+     -18.371773858893455,
+     14.733133274643095
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -61.59710602527195,
+     -26.625420632311585,
+     17.73972573807734
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG20261023121201__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -57.645589821124524,
+     -14.948344295346732,
+     -43.66895241516609
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.05790967560309,
+     46.02576444419932,
+     11.254652916877552
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     44.66104218888117,
+     -35.22718837067105,
+     9.303895850253896
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     60.99854580179357,
+     -30.935022894425405,
+     12.946556815291917
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     70.9437563999534,
+     -21.18139194357767,
+     12.559370675018197
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_1_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     67.52430785051934,
+     -24.038544846808723,
+     12.58578354071524
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.11520074368819,
+     -25.79869110590266,
+     12.847101784969254
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     71.18128293414567,
+     -36.20401863368038,
+     11.006097457965094
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     68.134351069156,
+     -39.127129721963925,
+     11.198785525260337
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.64960104404777,
+     -42.28122688065843,
+     11.874488966067055
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3645__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -26.78832273955621,
+     -74.37328273173574,
+     16.674678444922296
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     61.84057306088897,
+     49.074425118110625,
+     9.75184021684602
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     43.095408153429204,
+     -35.66989350528428,
+     8.960896329486673
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_1_2_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     60.15940764087866,
+     -31.91006227986157,
+     12.874643285004147
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     70.66289463907805,
+     -22.043173772699262,
+     12.731052426203323
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_1_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     67.19782779860292,
+     -24.83004282943972,
+     12.670107680454977
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_1_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     65.75639910864783,
+     -26.563869309158193,
+     12.893140089192627
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     71.04383294169415,
+     -36.708508069666834,
+     11.216748479833818
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_2_3_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     67.96948887355501,
+     -39.60843749022835,
+     11.29074681649419
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_2_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     66.44534978977227,
+     -42.76153465004098,
+     11.90285354717947
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3646__trees_3_4_5",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     -26.919382980094067,
+     -74.12289222869897,
+     16.11448481202638
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3924__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     0.037960075980993935,
+     -27.37773482617228,
+     -11.314054952059182
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3924__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     2.7324412920414005,
+     -29.725173151288203,
+     -3.4229104965222685
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3924__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     6.5168265814199735,
+     -30.92835252823616,
+     0.5866591220814854
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3924__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     2.6196046177505257,
+     -32.51973756166768,
+     3.3435701830570226
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3925__trees_1_2_3",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     0.06951276022656216,
+     -26.94330415796222,
+     -12.352957600205439
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3925__trees_1_2_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     2.7387524706161717,
+     -29.76997441636973,
+     -3.1849735561284405
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3925__trees_1_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     6.536714659199069,
+     -30.915322419517533,
+     1.4757385014914899
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  },
+  {
+   "case": "IMG_3925__trees_2_3_4",
+   "result": {
+    "pose_accepted": true,
+    "camera_enu_m": [
+     2.658219155361755,
+     -32.35948753160732,
+     4.743301392968314
+    ],
+    "roots_in_front": 2,
+    "roots_upright": 1,
+    "camera_reference_used": false,
+    "camera_height_input_m": null
+   }
+  }
+ ]
+}

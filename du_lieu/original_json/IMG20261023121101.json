@@ -1,0 +1,92 @@
+{
+  "image": "IMG20261023121101.jpg",
+  "source_d6_alias": "d6 (8).jpg",
+  "camera_height_m": 12.92,
+  "camera_height_note": "h = 12.92 + 1.95 = 14.87m",
+  "camera_focal_px": 3107.5,
+  "camera_focal_source": {
+    "method": "oppo_reno13_5g_f18_reference_scaled_by_resolution",
+    "device": "OPPO Reno13 5G",
+    "aperture": "F1.8",
+    "reference_focal_px": 6215.0,
+    "reference_size_wh": [
+      8192,
+      6144
+    ],
+    "image_size_wh": [
+      4096,
+      3072
+    ],
+    "horizontal_fov_deg": 66.7738
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "Cây 1 (Bờ bắc-đông gần C7)",
+      "pixel": [
+        583.0,
+        2003.0
+      ],
+      "gps": [
+        21.004248,
+        105.84369,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "Cây 2 (Cạnh lối xe máy)",
+      "pixel": [
+        1685.0,
+        1981.0
+      ],
+      "gps": [
+        21.004037,
+        105.843678,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "Cây 3 (Trước tòa D3)",
+      "pixel": [
+        2590.0,
+        1957.0
+      ],
+      "gps": [
+        21.003835,
+        105.843668,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Cây 4 (Bờ đông nam)",
+      "pixel": [
+        3234.0,
+        2004.0
+      ],
+      "gps": [
+        21.003711,
+        105.843561,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.00422222222222,
+    "longitude": 105.843,
+    "height": 12.92,
+    "description": "Camera D6 (21°00'15.2\"N 105°50'34.8\"E, h = 12.92 + 1.95 = 14.87m)"
+  },
+  "user_visual_approval": "Locked per user review: tree_1..4 GREEN, tree_5 dropped (clipped at right edge)",
+  "reference_height_note": "camera_height_m va ground_truth_gps.height dat 12.92 m theo thong nhat ngay 18/11/2026 (file goc: 14.87 m)",
+  "best3_known": {
+    "trees_1based": [
+      1,
+      3,
+      4
+    ],
+    "note": "Chi tham khao: bo 3 cay co sai so nho nhat trong cac lan da chay (chon theo sai so da biet). Khong xoa cay nao."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "derived_from": "team_depth_pro_fast_cut_20261109",
+  "original_core_sha256": "4d0571d93a4cfed87bd6fbc289368a3a4a99703cb4d082d679c93a356fed3f98",
+  "compact_core_sha256": "885d20c89965c89749a09d645597473aed6d245fdf807df87bfc5bc056a9a197",
+  "changes": [
+    "Load versioned compact active FP16 payload with strict state loading",
+    "Replace already-skipped image blocks with Identity before loading weights",
+    "Skip those Identity modules when creating image quantization targets"
+  ],
+  "original_backend_unchanged": true,
+  "active_graph_pruning_added": false,
+  "camera_origin_solver_modified": false,
+  "upstream_provenance": {
+    "source_zip": "D:/toi uu v3.zip",
+    "only_depth_backend_used": true,
+    "team_position_solver_not_used": true,
+    "files": [
+      {
+        "path": "app/google_colab_v3.py",
+        "sha256": "4d0571d93a4cfed87bd6fbc289368a3a4a99703cb4d082d679c93a356fed3f98",
+        "bytes": 120860
+      },
+      {
+        "path": "app/main_v3.py",
+        "sha256": "1e907cdac82621303e99ad4042c83ef6e52b67ac69c58b36ed607dd34191bd06",
+        "bytes": 59949
+      },
+      {
+        "path": "third_party/ml-depth-pro/ACKNOWLEDGEMENTS.md",
+        "sha256": "82d9abc720d3b6798e956056f5cffd61ed7706ce0a3c0247c1c0fc9ca6c47c8f",
+        "bytes": 23513
+      },
+      {
+        "path": "third_party/ml-depth-pro/LICENSE",
+        "sha256": "04a3e36c0ebc3097754ccfe3412fd06f2669ae9a480e7e9fbceb568bda1db40d",
+        "bytes": 2719
+      },
+      {
+        "path": "third_party/ml-depth-pro/pyproject.toml",
+        "sha256": "c83709bc37de37f013bb5a61f0a2ff9a1f553cf5a07d976c568730e6c5e3c88b",
+        "bytes": 1203
+      },
+      {
+        "path": "third_party/ml-depth-pro/README.md",
+        "sha256": "b9535cad2f76c7f3dfa68ffdec964c7facfbc5c637caa60f8fa27172991e9c6e",
+        "bytes": 3873
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/cli/run.py",
+        "sha256": "a172996eba8386a639f029043d07b1c190fa1cc59db0019c3aee005d35558df3",
+        "bytes": 4940
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/cli/__init__.py",
+        "sha256": "fb56f184865baf6629155928eb5ed9df7371a0906b0e87e57b60819b9b504fbd",
+        "bytes": 131
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/depth_pro.py",
+        "sha256": "a39840f13104810582aa098373a1298bcf12a1777fcca78dd35c91bd644c1921",
+        "bytes": 9421
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/eval/boundary_metrics.py",
+        "sha256": "95e2cac5403d5870b501ac3706b60504422a6d9f94d956cd26026e406559ac97",
+        "bytes": 10149
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/eval/dis5k_sample_list.txt",
+        "sha256": "583b2e0eb8506ca334d8fa8b54e91ebfa7503a87cd1adb279e6291ac45ff32bd",
+        "bytes": 13847
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/network/decoder.py",
+        "sha256": "1c3a1fe409e81781365829640542c4519c2fe5b7123b981f8eda23c2ef0f033d",
+        "bytes": 6368
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/network/encoder.py",
+        "sha256": "580f13f2fb4a44559186be06e6ea7ee8b5beb7290bbe68cbfaa829104a0dc283",
+        "bytes": 11664
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/network/fov.py",
+        "sha256": "28ac93a0530949c31d27278d8fc9e5cc8e211c32fa10a38b485cbf9612ead0c0",
+        "bytes": 2561
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/network/vit.py",
+        "sha256": "ae7b71fd88f12c236d1f7fbc9e4e8703751f68efb4c23a1b1fe7f6021258ba0f",
+        "bytes": 4109
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/network/vit_factory.py",
+        "sha256": "c85d0e6899058d55667fabf0d00742b4f321aba3798f760bb7a92d28219996af",
+        "bytes": 3751
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/network/__init__.py",
+        "sha256": "2a04172af2d39842c68010cf56f69d454d824a75dd0d33d94bd8632140b9ec80",
+        "bytes": 87
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/utils.py",
+        "sha256": "498980ccfbeaa5b00fd5e8955870d5cade8327c7e0c73593b85ba49424193a03",
+        "bytes": 3592
+      },
+      {
+        "path": "third_party/ml-depth-pro/src/depth_pro/__init__.py",
+        "sha256": "ef5b0714219d3172dc4181e092c82a8fc675cc1924de6d52414d7cf235c1a730",
+        "bytes": 179
+      }
+    ]
+  }
+}

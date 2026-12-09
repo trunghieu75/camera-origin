@@ -1,0 +1,104 @@
+{
+  "image": "IMG_3646.HEIC",
+  "camera_height_m": 12.92,
+  "camera_height_note": "h = 12.92 + 1.95 = 14.87m (chuỗi D9 tầng 4)",
+  "camera_focal_px": 3000.0,
+  "image_size_wh": [
+    4032,
+    3024
+  ],
+  "camera_focal_source": {
+    "method": "datasheet",
+    "device": "Apple iPhone 14",
+    "camera_module": "Main camera 26mm f/1.5",
+    "focal_length_mm": 5.7,
+    "sensor_pixel_pitch_um": 1.9,
+    "image_size_wh": [
+      4032,
+      3024
+    ],
+    "formula": "5.7mm / 1.9um = 3000.0 px"
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "Bồn 1 (Gốc cây bồn bán nguyệt góc trái ven hồ)",
+      "pixel": [
+        798.0,
+        2372.0
+      ],
+      "gps": [
+        21.00409520688581,
+        105.8430891237966,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "Bồn 2 (Gốc cây bồn bán nguyệt thứ 2 ven hồ)",
+      "pixel": [
+        1567.0,
+        2263.0
+      ],
+      "gps": [
+        21.0042786,
+        105.8430952,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "Bồn 3 (Gốc cây bồn bán nguyệt thứ 3 ven hồ)",
+      "pixel": [
+        2192.0,
+        2228.0
+      ],
+      "gps": [
+        21.00441884712776,
+        105.84315752011592,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Bồn 4 (Gốc cây bồn bán nguyệt thứ 4 ven hồ)",
+      "pixel": [
+        2450.0,
+        2252.0
+      ],
+      "gps": [
+        21.0044352,
+        105.8432354,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_5",
+      "description": "Bồn 5 (Gốc cây bồn bán nguyệt thứ 5 trước Alumni)",
+      "pixel": [
+        3164.0,
+        2380.0
+      ],
+      "gps": [
+        21.00441133517663,
+        105.84343579927338,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003884646696555,
+    "longitude": 105.84375400309402,
+    "height": 12.92,
+    "description": "Ground truth GPS D9 (h = 12.92 + 1.95 = 14.87m)"
+  },
+  "reference_height_note": "camera_height_m va ground_truth_gps.height dat 12.92 m theo thong nhat ngay 18/11/2026 (file goc: 14.87 m)",
+  "best3_known": {
+    "trees_1based": [
+      1,
+      3,
+      5
+    ],
+    "note": "Chi tham khao: bo 3 cay co sai so nho nhat trong cac lan da chay (chon theo sai so da biet). Khong xoa cay nao."
+  }
+}

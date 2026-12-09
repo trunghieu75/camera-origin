@@ -1,0 +1,65 @@
+{
+ "image": "../anh/IMG20261023121101.jpg",
+ "camera_focal_px": 3107.5,
+ "camera_focal_source": {
+  "method": "oppo_reno13_5g_f18_reference_scaled_by_resolution",
+  "device": "OPPO Reno13 5G",
+  "aperture": "F1.8",
+  "reference_focal_px": 6215.0,
+  "reference_size_wh": [
+   8192,
+   6144
+  ],
+  "image_size_wh": [
+   4096,
+   3072
+  ],
+  "horizontal_fov_deg": 66.7738
+ },
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "description": "Cây 1 (Bờ bắc-đông gần C7)",
+   "pixel": [
+    583.0,
+    2003.0
+   ],
+   "gps": [
+    21.004248,
+    105.84369,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_2",
+   "description": "Cây 2 (Cạnh lối xe máy)",
+   "pixel": [
+    1685.0,
+    1981.0
+   ],
+   "gps": [
+    21.004037,
+    105.843678,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_4",
+   "description": "Cây 4 (Bờ đông nam)",
+   "pixel": [
+    3234.0,
+    2004.0
+   ],
+   "gps": [
+    21.003711,
+    105.843561,
+    0.0
+   ]
+  }
+ ],
+ "pixel_resolution": [
+  4096,
+  3072
+ ],
+ "pixel_coordinate_system": "exif_oriented"
+}

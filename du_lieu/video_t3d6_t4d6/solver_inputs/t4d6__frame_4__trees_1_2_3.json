@@ -1,0 +1,51 @@
+{
+ "image": "../anh/t4d6__frame_4.jpg",
+ "camera_focal_px": 1699.0,
+ "camera_focal_source": {
+  "method": "checkerboard calibration (OPPO CPH2363, 1920x1080), fx=1699.8 fy=1697.5; principal point taken as image centre, no undistortion",
+  "image_size_wh": [
+   1920,
+   1080
+  ],
+  "reference_focal_px": 1699.0,
+  "calibration_verified": true
+ },
+ "landmarks": [
+  {
+   "id": "cay_1",
+   "pixel": [
+    199.15,
+    557.8
+   ],
+   "gps": [
+    21.004425253033848,
+    105.84341733107641,
+    0.0
+   ]
+  },
+  {
+   "id": "cay_2",
+   "pixel": [
+    874.52,
+    328.71
+   ],
+   "gps": [
+    21.004267501987435,
+    105.84367616422044,
+    0.0
+   ]
+  },
+  {
+   "id": "cay_3",
+   "pixel": [
+    1421.47,
+    322.42
+   ],
+   "gps": [
+    21.004052892418375,
+    105.84365877751856,
+    0.0
+   ]
+  }
+ ]
+}

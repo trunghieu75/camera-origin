@@ -1,0 +1,34 @@
+{
+  "checkpoint": {
+    "verified": true,
+    "checkpoint_sha256": "f37ceb067a64b0a992797d3a1b14c6565feeccb3c0dd73912ec7b7e4a2a02259",
+    "final_checkpoint_sha256": "f37ceb067a64b0a992797d3a1b14c6565feeccb3c0dd73912ec7b7e4a2a02259",
+    "checkpoint_path": "/home/camera/camera-origin/checkpoints/depth_pro_fast_cut_active_qnnpack_int8.pt",
+    "initial_hash_seconds": 0.4156251209999482,
+    "final_hash_seconds": 0.4178861970003709,
+    "cached_checkpoint_hash_uses": 120,
+    "full_checkpoint_content_hashes": 2,
+    "metadata_checked_for_every_use": true,
+    "identity_fields": [
+      "device",
+      "inode",
+      "size",
+      "mtime_ns",
+      "ctime_ns"
+    ],
+    "other_files_hashed_normally": true,
+    "neural_results_cached": false,
+    "scope": "One resident-model session only; initial/final content hashes outside per-image timers",
+    "provisional_outputs_until_final_verification": true
+  },
+  "sources": {
+    "verified": true,
+    "changed_sources": [],
+    "cached_source_files": 27,
+    "cached_uses": 6933,
+    "full_hashes_at_first_use": 27,
+    "full_rehash_at_session_end": 27,
+    "final_rehash_seconds": 0.009875145000023622,
+    "scope": "Project .py sources only; images/configs/checkpoint/output files hashed as before"
+  }
+}

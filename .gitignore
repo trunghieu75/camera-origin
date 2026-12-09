@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# checkpoint is published as a GitHub Release asset (455 MB > GitHub's 100 MB file limit)
+checkpoints/*.pt
+ket_qua_moi/
