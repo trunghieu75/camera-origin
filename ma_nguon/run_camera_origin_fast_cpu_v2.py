@@ -83,7 +83,7 @@ def main():
     from thu_vien.fast_request_session import SessionSourceDigest,preload_request_modules,freeze_long_lived_objects
     from thu_vien.resident_request import run_request,oriented_size_without_decode
     if is_pi:
-        from tools.pi5_measurement import hardware_identity
+        from thu_vien.pi5_measurement import hardware_identity
         if not hardware_identity()['actual_pi5_arm64']:p.error('This ARM entrypoint requires an actual Raspberry Pi 5')
         from thu_vien.depth_pro_pi5_grouped_dispatch import PiGroupedRunner as Dispatch
     else:
