@@ -51,11 +51,24 @@ Gói chỉ chứa các file mà cấu hình hiện tại thực sự dùng. Danh
 | Python | 3.9.13 | 3.12.16 |
 | PyTorch | 2.8.0+cpu | 2.8.0+cpu |
 
-Gói Python cần có: `numpy==2.0.2`, `timm==1.0.30`, `Pillow==11.3.0`, `opencv-python-headless==4.11.0.86`, `pillow-heif`, `torchvision` (bản đi cùng torch 2.8.0).
+Gói Python cần có: `numpy==2.0.2`, `timm==1.0.30`, `Pillow==11.3.0`, `opencv-python-headless==4.11.0.86`, `pillow-heif`, `psutil`, `torchvision` (bản đi cùng torch 2.8.0).
+
+## Cài đặt từ GitHub
+
+1. Tải mã: `git clone https://github.com/trunghieu75/camera-origin.git` (hoặc Code → Download ZIP), rồi vào thư mục `camera-origin`.
+2. Tải checkpoint `depth_pro_fast_cut_active_qnnpack_int8.pt` (455 MB) ở mục Releases: https://github.com/trunghieu75/camera-origin/releases/download/v1.0/depth_pro_fast_cut_active_qnnpack_int8.pt và đặt vào `checkpoints/`. SHA-256: `f37ceb067a64b0a992797d3a1b14c6565feeccb3c0dd73912ec7b7e4a2a02259`.
+3. Cài Python 3.9 (laptop) hoặc 3.12 (Pi 5), rồi cài gói:
+
+```
+pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cpu
+pip install numpy==2.0.2 timm==1.0.30 Pillow==11.3.0 opencv-python-headless==4.11.0.86 pillow-heif psutil
+```
+
+Kernel biên dịch sẵn trong `native/` chỉ có cho Windows x86-64 (`.dll`) và Pi 5 ARM64 (`.so`); hai môi trường này là môi trường đã kiểm chứng.
 
 ## Chạy
 
-Chạy từ trong thư mục chứa file này (`Code Camera origin`):
+Chạy từ trong thư mục chứa file này (`camera-origin` khi tải từ GitHub, `Code Camera origin` trong gói Drive):
 
 ```
 python chay_camera_origin.py --outputs ket_qua_moi/120_bo
