@@ -209,7 +209,7 @@ Các mục dưới đây ghi tên thư mục theo cấu trúc hiện tại. "Gi�
 - **Video trên Pi 5 (09/12/2026):** chạy bản GitHub (commit `295ebea`) trên Pi 5: 10/10 khung được chấp nhận, sai số ngang TB 4,86 m, lệch laptop TB 0,24 m, khoảng 3,9 s/khung khi chạy liên tiếp. Chi tiết: `ket_qua/video/KET_QUA_VIDEO.md`.
 - **Ablation (03/12/2026):** chạy lại `chay_camera_origin.py` trên laptop (421 s cho 120 bộ), rồi `danh_gia/ablation_cac_buoc.py`: cả 5 bậc của 120 bộ trùng tuyệt đối với `ket_qua/ablation/laptop_replay_frozen.json`. `danh_gia/ablation_depth_pro_day_du.py` đã chạy thử trong gói trên một bộ (D6_moi_1, cây 1-2-3) bằng Python 3.9: vị trí lệch 2×10⁻⁵ m so với lượt chạy đủ 120 bộ (Python 3.11) trong `ket_qua/ablation/fullfp32_*`, do khác phiên bản PyTorch; số trong bài lấy từ lượt đủ 120 bộ đó.
 
-- **Sắp xếp lại thư mục (10/12/2026):** sau khi chuyển mã vào `ma_nguon/` và `danh_gia/`, chạy lại trên laptop: 120/120 bộ trùng từng chữ số với `ket_qua/camera_origin_laptop_120_bo/`, 10/10 khung video trùng với kết quả video của laptop; `danh_gia/` cho lại đúng P3P, [11] với tiêu cự khóa, kiểm định theo cặp, Hình 4–6 và số liệu 4,03 / 3,60 m / 86 bộ của Pi.
+- **Sắp xếp lại thư mục (10/12/2026):** sau khi chuyển mã vào `ma_nguon/` và `danh_gia/`, chạy lại trên laptop: 120/120 bộ trùng từng chữ số với `ket_qua/camera_origin_laptop_120_bo/`, 10/10 khung video trùng với kết quả video của laptop (chạy với đường dẫn Python chỉ gồm repo này); trên Pi 5: 120/120 bộ trùng với `ket_qua/camera_origin_pi5_120_bo/` (592 s) và 10/10 khung trùng với kết quả video Pi; `danh_gia/` cho lại đúng P3P, [11] với tiêu cự khóa, kiểm định theo cặp, Hình 4–6 và số liệu 4,03 / 3,60 m / 86 bộ của Pi.
 
 ## Kết quả chính (120 bộ, sai số ngang)
 
