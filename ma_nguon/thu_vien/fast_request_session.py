@@ -110,7 +110,7 @@ def preload_request_modules():
     """Import modules a request needs (cv2, geometry, V3) before timing starts."""
     started=time.perf_counter()
     import cv2  # noqa: F401  (automatic vertical)
-    from src import (automatic_vertical_batched,locked_focal_geometry,guarded_origin_pipeline,  # noqa: F401
+    from thu_vien import (automatic_vertical_batched,locked_focal_geometry,guarded_origin_pipeline,  # noqa: F401
         guarded_origin_selection,team_v3_range_calibration,v3_quality_selection,origin_input_sensitivity,
         anchored_depth_sampling,depth_pro_query_support,pose_acceptance,oriented_origin_selection,
         low_confidence_origin_selection,noise_budget_origin_selection,depth_pro_compact_planning,

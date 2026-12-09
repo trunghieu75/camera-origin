@@ -25,7 +25,7 @@ class SmallUp:
                        minimum_line_length_px=base.minimum_line_length_px * new / old)
 
     def __enter__(self):
-        from src import automatic_vertical_batched as avb
+        from thu_vien import automatic_vertical_batched as avb
         self.saved = avb.BatchedAutomaticVertical.__call__; saved = self.saved; state = self
         def call(inner, rgb, focal, protocol=None):
             h, w = rgb.shape[:2]; p = state.protocol_for((w, h)); state.calls += 1
@@ -35,5 +35,5 @@ class SmallUp:
         return self
 
     def __exit__(self, *exc):
-        from src import automatic_vertical_batched as avb
+        from thu_vien import automatic_vertical_batched as avb
         avb.BatchedAutomaticVertical.__call__ = self.saved

@@ -159,7 +159,7 @@ def main():
             from thu_vien.parallel_vertical import ParallelVertical
             pup=ParallelVertical(pipe).__enter__()
         if is_pi:
-            from src import memory_tuning;memory_tuning.apply_trim_only()
+            from thu_vien import memory_tuning;memory_tuning.apply_trim_only()
         for index,job in enumerate(jobs):
             if pre and index+1<len(jobs):pre.next_job=jobs[index+1]
             r=run_request(pipe,job,job['folder'],mode,session,write_research_files=not a.minimal_files)
