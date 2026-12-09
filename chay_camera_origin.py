@@ -1,6 +1,6 @@
 """Chạy Camera-origin trên các file solver_input (mặc định: cả 120 bộ trong du_lieu/solver_inputs).
 
-Giống lượt chạy 25/11/2026: đăng ký bộ đọc HEIC (pillow-heif) rồi gọi run_camera_origin_fast_cpu_v2.py
+Giống lượt chạy 25/11/2026: đăng ký bộ đọc HEIC (pillow-heif) rồi gọi ma_nguon/run_camera_origin_fast_cpu_v2.py
 với các mặc định hiện tại (laptop 8 luồng, Pi 4 luồng, chạy theo lô có pipeline).
 
 Ví dụ:
@@ -12,7 +12,7 @@ import argparse, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / 'ma_nguon'))
 
 p = argparse.ArgumentParser()
 p.add_argument('--outputs', required=True)
@@ -23,5 +23,5 @@ configs = args.configs or [str(x) for x in sorted((ROOT / 'du_lieu/solver_inputs
 import pillow_heif
 pillow_heif.register_heif_opener()
 import run_camera_origin_fast_cpu_v2 as app
-sys.argv = [str(ROOT / 'run_camera_origin_fast_cpu_v2.py'), '--batch-configs', *configs, '--outputs', args.outputs, *extra]
+sys.argv = [str(ROOT / 'ma_nguon/run_camera_origin_fast_cpu_v2.py'), '--batch-configs', *configs, '--outputs', args.outputs, *extra]
 sys.exit(app.main())

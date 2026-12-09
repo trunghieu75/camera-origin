@@ -3,35 +3,35 @@
 Same Apple Depth Pro fast-cut INT8 checkpoint, grouped FC2, automatic vertical,
 original guarded Kabsch/SVD + Huber geometry, V3 compensation and V3 quality
 selection as run_camera_origin_fast_cpu.py.  Request overhead reduced with
-exact-result changes only (src/fast_request_geometry.py, src/fast_request_session.py).
+exact-result changes only (thu_vien/fast_request_geometry.py, thu_vien/fast_request_session.py).
 --legacy-request-path runs the 15/11 request code with the same resident model.
 Default since 16/11: ConvTranspose2d (k=2, s=2 upsamplers) computed as one FP32
-GEMM (src/depth_pro_gemm_conv_transpose.py): same weights/precision, summation
+GEMM (thu_vien/depth_pro_gemm_conv_transpose.py): same weights/precision, summation
 order differs, so depth agrees to FP32 rounding (~1e-6 rel.), not bit for bit;
 16-image check: positions within 0.14 mm on Pi, 0.1 mm on laptop, no decision
 changed.  --exact-conv-transpose restores PyTorch's own (bit-exact) path.
 Pi only, default: activation quantisation in one native call per Linear
-(src/depth_pro_pi5_fused_quantize.py), bit-identical (16/16 images);
+(thu_vien/depth_pro_pi5_fused_quantize.py), bit-identical (16/16 images);
 --no-fused-quantize uses the PyTorch quantisation calls.
 Pi only, default: SDOT GEMM v2 (native/pi5_int8_dot_v2.cpp; activations
 sign-flipped once per call), bit-identical (16/16 images); --no-sdot-v2 disables.
 Laptop only, default since 16/11: register-tiled AVX2 INT8 GEMM v2
 (native/portable_int8_x86_v2.cpp), bit-identical (16/16); --no-portable-v2 disables.
 Laptop default since 16/11: automatic Up computed in a thread while depth runs
-(src/parallel_vertical.py), bit-identical (16/16); --no-parallel-up disables.
+(thu_vien/parallel_vertical.py), bit-identical (16/16); --no-parallel-up disables.
 Pi default since 18/11 as well (same-session -6.1%, bit-identical, no extra RAM).
 Laptop batches, default since 16/11: the next image's depth is computed while the
-current image finishes (src/pipelined_depth.py); bit-identical; --no-pipeline disables.
+current image finishes (thu_vien/pipelined_depth.py); bit-identical; --no-pipeline disables.
 Pi since 18/11 as well (same-session -4.9%), with malloc_trim between images and the single-copy
 image decode in run_autonomous.run: peak RSS about 2.6-2.9 GiB on the 8K set, results bit-identical.
 Default since 19/11/2026: only the global patch of the fast-cut network is computed
-(src/fast_cut_patch_cap.py); Pi 16 images: 8.71 -> 4.99 s/image, mean horizontal 5.06 -> 5.42 m.
+(thu_vien/fast_cut_patch_cap.py); Pi 16 images: 8.71 -> 4.99 s/image, mean horizontal 5.06 -> 5.42 m.
 --detail-patches restores the 3-patch network.
 Pi default since 20/11/2026: NEON FP16 attention kernel v5, Q.K/P.V merged to FP32 every 8
-(src/depth_pro_pi5_fp16_attention.py); changes results: Pi 16 images 4.75 -> 4.41 s/image, mean horizontal
+(thu_vien/depth_pro_pi5_fp16_attention.py); changes results: Pi 16 images 4.75 -> 4.41 s/image, mean horizontal
 5.42 -> 5.27 m, mean |Up| 1.80 -> 1.89 m.  --no-fp16-attention restores PyTorch FP32 attention.
 Default since 20/11/2026: Huber scale loop of the batched geometry in C (native/huber_scale.c,
-src/native_huber.py), bit-identical; --no-native-huber uses the numpy loop.
+thu_vien/native_huber.py), bit-identical; --no-native-huber uses the numpy loop.
 --minimal-files writes only the prediction/result per image (research JSON of
 the original pipeline is still written by the unchanged inner pipeline).
 No camera reference, camera height or online service is used.
@@ -79,16 +79,16 @@ def main():
     torch.set_num_threads(threads);torch.set_num_interop_threads(1)
     import run_autonomous as app
     from run_camera_origin_checked import resolve_image
-    from src.depth_pro_fast_cut import FastCutPipeline
-    from src.fast_request_session import SessionSourceDigest,preload_request_modules,freeze_long_lived_objects
-    from src.resident_request import run_request,oriented_size_without_decode
+    from thu_vien.depth_pro_fast_cut import FastCutPipeline
+    from thu_vien.fast_request_session import SessionSourceDigest,preload_request_modules,freeze_long_lived_objects
+    from thu_vien.resident_request import run_request,oriented_size_without_decode
     if is_pi:
         from tools.pi5_measurement import hardware_identity
         if not hardware_identity()['actual_pi5_arm64']:p.error('This ARM entrypoint requires an actual Raspberry Pi 5')
-        from src.depth_pro_pi5_grouped_dispatch import PiGroupedRunner as Dispatch
+        from thu_vien.depth_pro_pi5_grouped_dispatch import PiGroupedRunner as Dispatch
     else:
-        from src.depth_pro_portable_int8 import PortableInt8Loading,install_portable
-        from src.depth_pro_grouped_dispatch import GroupedDispatchRunner as Dispatch
+        from thu_vien.depth_pro_portable_int8 import PortableInt8Loading,install_portable
+        from thu_vien.depth_pro_grouped_dispatch import GroupedDispatchRunner as Dispatch
     mode='legacy' if a.legacy_request_path else 'fast'
     gemm_convt=mode=='fast' and not a.exact_conv_transpose
     fused_q=is_pi and mode=='fast' and not a.no_fused_quantize
@@ -121,42 +121,42 @@ def main():
     try:
         load=time.perf_counter()
         with nullcontext() if is_pi else PortableInt8Loading():
-            pipe=FastCutPipeline(ROOT/'checkpoints/depth_pro_fast_cut_active_qnnpack_int8.pt',threads=threads,
+            pipe=FastCutPipeline(ROOT.parent/'checkpoints/depth_pro_fast_cut_active_qnnpack_int8.pt',threads=threads,
                 focal_px=jobs[0]['focal'],reference_size=jobs[0]['size'],prequantized_checkpoint=True,pi5_dot=is_pi)
         if not is_pi:install_portable(pipe.runtime.backend.runner)
         ctx=Dispatch(pipe.runtime.backend.runner);ctx.__enter__()
         load=time.perf_counter()-load;preload=0.;frozen_gc=None
         if mode=='fast':preload=preload_request_modules();frozen_gc=freeze_long_lived_objects()
         if gemm_convt:
-            from src.depth_pro_gemm_conv_transpose import GemmConvTranspose
+            from thu_vien.depth_pro_gemm_conv_transpose import GemmConvTranspose
             convt=GemmConvTranspose().__enter__()
         if sdot_v2:
-            from src.depth_pro_pi5_sdot_v2 import SdotV2Runner
+            from thu_vien.depth_pro_pi5_sdot_v2 import SdotV2Runner
             sd2=SdotV2Runner(pipe.runtime.backend.runner).__enter__()
         if fused_q:
-            from src.depth_pro_pi5_fused_quantize import FusedQuantizeRunner
+            from thu_vien.depth_pro_pi5_fused_quantize import FusedQuantizeRunner
             fq=FusedQuantizeRunner(threads).__enter__()
         if portable_v2:
-            from src.depth_pro_portable_v2 import PortableV2Kernel
+            from thu_vien.depth_pro_portable_v2 import PortableV2Kernel
             pv2=PortableV2Kernel(pipe.runtime.backend.runner,threads).__enter__()
         pcap=None
         if not a.detail_patches:  # default since 19/11/2026 (user accepted the speed/accuracy trade)
-            from src.fast_cut_patch_cap import PatchCap
+            from thu_vien.fast_cut_patch_cap import PatchCap
             pcap=PatchCap(0).__enter__()
         if is_pi and mode=='fast' and not a.no_fp16_attention:  # Pi default since 20/11/2026 (user accepted)
-            from src.depth_pro_pi5_fp16_attention import NativeFP16Attention
+            from thu_vien.depth_pro_pi5_fp16_attention import NativeFP16Attention
             f16=NativeFP16Attention(threads=threads,merge=8,merge_pv=a.fp16_merge_pv,version=5).__enter__()
         if a.up_max_dim!=2048:
-            from src.small_up import SmallUp
+            from thu_vien.small_up import SmallUp
             sup=SmallUp(a.up_max_dim).__enter__()
         if mode=='fast' and not a.no_native_huber:
-            from src.native_huber import NativeHuber
+            from thu_vien.native_huber import NativeHuber
             nh=NativeHuber().__enter__()
         if pipeline and len(jobs)>1:
-            from src.pipelined_depth import DepthPrefetch
+            from thu_vien.pipelined_depth import DepthPrefetch
             pre=DepthPrefetch(pipe).__enter__()
         if parallel_up:
-            from src.parallel_vertical import ParallelVertical
+            from thu_vien.parallel_vertical import ParallelVertical
             pup=ParallelVertical(pipe).__enter__()
         if is_pi:
             from src import memory_tuning;memory_tuning.apply_trim_only()

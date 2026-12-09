@@ -15,23 +15,23 @@ import numpy as np
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent
-from src.autonomous_geometry import AutonomousProtocol, localize, geometry
-from src.automatic_image_vertical import AutomaticVerticalProtocol, automatic_vertical
-from src.accuracy_refinement import AccuracyProtocol, solve_geometry
-from src.depth_ensemble import VIEW_NAMES, augment_rgb, restore_depth
-from src.geometry_validation import validate_world_geometry
-from src.pose_acceptance import ground_landmark_side_check, assess_pose, PoseAcceptanceProtocol
+from thu_vien.autonomous_geometry import AutonomousProtocol, localize, geometry
+from thu_vien.automatic_image_vertical import AutomaticVerticalProtocol, automatic_vertical
+from thu_vien.accuracy_refinement import AccuracyProtocol, solve_geometry
+from thu_vien.depth_ensemble import VIEW_NAMES, augment_rgb, restore_depth
+from thu_vien.geometry_validation import validate_world_geometry
+from thu_vien.pose_acceptance import ground_landmark_side_check, assess_pose, PoseAcceptanceProtocol
 
-SOURCE_FILES = ['src/rigid_registration.py', 'src/scale_calibration.py', 'src/geodesy.py',
-                'src/accuracy_refinement.py', 'src/joint_depth_refinement.py', 'src/image_vertical.py',
-                'src/automatic_image_vertical.py', 'src/autonomous_geometry.py',
-                'src/geometry_acceleration.py', 'src/depth_pro_cpu.py',
-                'src/depth_pro_landmark_sparse.py','src/depth_pro_local_decoder.py',
-                'src/depth_pro_multiscale_sparse.py','src/depth_pro_query_support.py',
-                'src/depth_pro_session.py','src/depth_pro_token_budget.py',
-                'src/depth_pro_openvino_stages.py', 'src/depth_pro_openvino_full.py',
-                'src/pose_acceptance.py', 'src/automatic_vertical_batched.py',
-                'src/automatic_vertical_cached.py','src/locked_focal_geometry.py',
+SOURCE_FILES = ['thu_vien/rigid_registration.py', 'thu_vien/scale_calibration.py', 'thu_vien/geodesy.py',
+                'thu_vien/accuracy_refinement.py', 'thu_vien/joint_depth_refinement.py', 'thu_vien/image_vertical.py',
+                'thu_vien/automatic_image_vertical.py', 'thu_vien/autonomous_geometry.py',
+                'thu_vien/geometry_acceleration.py', 'thu_vien/depth_pro_cpu.py',
+                'thu_vien/depth_pro_landmark_sparse.py','thu_vien/depth_pro_local_decoder.py',
+                'thu_vien/depth_pro_multiscale_sparse.py','thu_vien/depth_pro_query_support.py',
+                'thu_vien/depth_pro_session.py','thu_vien/depth_pro_token_budget.py',
+                'thu_vien/depth_pro_openvino_stages.py', 'thu_vien/depth_pro_openvino_full.py',
+                'thu_vien/pose_acceptance.py', 'thu_vien/automatic_vertical_batched.py',
+                'thu_vien/automatic_vertical_cached.py','thu_vien/locked_focal_geometry.py',
                 'run_autonomous.py', 'run_autonomous_batch.py']
 
 
@@ -169,7 +169,7 @@ def infer(rgb, checkpoint, repository, requested_device, out, image_hash, checkp
              'openvino_runtime_dir':str(Path(openvino_runtime_dir).resolve()) if openvino_runtime_dir is not None else None,
              'openvino_full_tokens':bool(openvino_full_tokens)})
     elif fast_cpu_load and device == 'cpu':
-        from src.depth_pro_cpu import load_depth_pro_cpu
+        from thu_vien.depth_pro_cpu import load_depth_pro_cpu
         model, transform = load_depth_pro_cpu(checkpoint, repository, stream_weights=cpu_stream_load)
     else:
         model, transform = depth_pro.create_model_and_transforms(
@@ -180,36 +180,36 @@ def infer(rgb, checkpoint, repository, requested_device, out, image_hash, checkp
     if cpu_patch_batch_size is not None:
         if device != 'cpu':
             raise ValueError('CPU patch batching requires the CPU device')
-        from src.depth_pro_cpu import configure_patch_batches
+        from thu_vien.depth_pro_cpu import configure_patch_batches
         configure_patch_batches(model, cpu_patch_batch_size)
     sparse_selector=None
     if sparse_landmark_pixels is not None:
-        from src.depth_pro_landmark_sparse import configure_sparse_landmark_patches,sparse_patch_plan
+        from thu_vien.depth_pro_landmark_sparse import configure_sparse_landmark_patches,sparse_patch_plan
         sparse_selector=(model.encoder.patch_encoder if session_reused else
             configure_sparse_landmark_patches(model,allow_middle_selection=multiscale_landmark_patches))
         if multiscale_landmark_patches:
-            from src.depth_pro_multiscale_sparse import multiscale_patch_plan
+            from thu_vien.depth_pro_multiscale_sparse import multiscale_patch_plan
     if local_landmark_decoder:
-        from src.depth_pro_local_decoder import configure_local_decoder,local_decoder_plan
+        from thu_vien.depth_pro_local_decoder import configure_local_decoder,local_decoder_plan
         if not session_reused:configure_local_decoder(model)
     if late_token_pool:
-        from src.depth_pro_token_budget import configure_fine_token_budget,FineTokenBudget
+        from thu_vien.depth_pro_token_budget import configure_fine_token_budget,FineTokenBudget
         if not session_reused:configure_fine_token_budget(model)
         sparse_selector._fine_token_budget=FineTokenBudget('late_pool',12)
     compiled_backend=None
     if openvino_runtime_dir is not None:
         if not session_reused:
             if openvino_full_tokens:
-                from src.depth_pro_openvino_full import configure_openvino_full_tokens as configure_backend
+                from thu_vien.depth_pro_openvino_full import configure_openvino_full_tokens as configure_backend
             else:
-                from src.depth_pro_openvino_stages import configure_openvino_grouped_stages as configure_backend
+                from thu_vien.depth_pro_openvino_stages import configure_openvino_grouped_stages as configure_backend
             model._openvino_grouped_runtime=configure_backend(
                 model,openvino_runtime_dir,threads=torch.get_num_threads())
         compiled_backend=model._openvino_grouped_runtime
         compiled_backend.enable(True)
     query_support=None
     if landmark_query_support:
-        from src.depth_pro_query_support import required_depth_support,query_patch_plan,query_sampling_protocol
+        from thu_vien.depth_pro_query_support import required_depth_support,query_patch_plan,query_sampling_protocol
         query_support=required_depth_support(sparse_landmark_pixels,(rgb.shape[1],rgb.shape[0]),
             protocol=query_sampling_protocol(len(view_names)),physical_views=len(view_names))
     model.eval()
@@ -325,15 +325,15 @@ def infer(rgb, checkpoint, repository, requested_device, out, image_hash, checkp
     gc.collect()
     if device == 'cuda': torch.cuda.empty_cache()
     if device == 'cpu':
-        from src.depth_pro_cpu import peak_process_memory_mb
+        from thu_vien.depth_pro_cpu import peak_process_memory_mb
         runtime['peak_process_memory_mb'] = peak_process_memory_mb()
     return maps, metadata, {'inference_rerun': True, 'device': device, 'runtime': runtime,
                             'depth_cache_saved': bool(write_depth_cache), 'map_sha256': checksums}
 
 
 def quality(depth, landmarks):
-    from src.depth_diagnostics import patch_statistics, vertical_depth_profile, summarize_vertical_profile
-    from src.landmark_quality import assess_landmark_quality
+    from thu_vien.depth_diagnostics import patch_statistics, vertical_depth_profile, summarize_vertical_profile
+    from thu_vien.landmark_quality import assess_landmark_quality
     values = []
     for item in landmarks:
         u, v = item['pixel']['u'], item['pixel']['v']
@@ -356,7 +356,7 @@ def quality(depth, landmarks):
 
 def post_evaluate(config_path, selected, frame):
     """Called only after selection_before_evaluation.json has been persisted."""
-    from src.evaluation import horizontal_error_m
+    from thu_vien.evaluation import horizontal_error_m
     config = read(config_path)
     reference = config.get('ground_truth_gps') or config.get('evaluation', {}).get('camera_ground_truth_gps')
     if not reference:
@@ -376,8 +376,8 @@ def plots(out, rgb, depth, landmarks, vertical, selected, evaluation):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    from src.visualization import save_input_landmarks, save_depth_map, save_registration_comparison, save_world_frame_3d, save_top_view
-    from src.camera_geometry import reconstruct_landmarks, CameraIntrinsics
+    from thu_vien.visualization import save_input_landmarks, save_depth_map, save_registration_comparison, save_world_frame_3d, save_top_view
+    from thu_vien.camera_geometry import reconstruct_landmarks, CameraIntrinsics
     save_input_landmarks(rgb, landmarks, out / 'input_landmarks.png')
     save_depth_map(depth, rgb.shape[:2], landmarks, out / 'depth_map.png')
     world, _ = geometry(landmarks)
@@ -516,12 +516,12 @@ def run(args,cpu_session=None):
     timing['automatic_vertical_seconds']=time.perf_counter()-stage
     backend=None
     if getattr(args,'accelerate_geometry',False):
-        from src.geometry_acceleration import BatchedGeometry
+        from thu_vien.geometry_acceleration import BatchedGeometry
         backend=BatchedGeometry(((image.width-1)/2,(image.height-1)/2),world)
     stage=time.perf_counter()
     geometry_maps=maps
     if getattr(args,'landmark_query_support',False):
-        from src.depth_pro_query_support import required_depth_support,CertifiedQueryDepth,query_sampling_protocol
+        from thu_vien.depth_pro_query_support import required_depth_support,CertifiedQueryDepth,query_sampling_protocol
         query_support=required_depth_support(pixel_uv,image.size,
             protocol=query_sampling_protocol(len(view_names)),physical_views=len(view_names))
         geometry_maps=[CertifiedQueryDepth(d,query_support.valid) for d in maps]
@@ -632,7 +632,7 @@ def main():
     parser.add_argument('--image', type=Path, help='Override the image filename in the JSON')
     parser.add_argument('--outputs', type=Path, help='New output directory; existing directories are never overwritten')
     parser.add_argument('--device', choices=['auto', 'cpu', 'cuda'], default='auto')
-    parser.add_argument('--checkpoint', type=Path, default=ROOT / 'checkpoints/depth_pro.pt')
+    parser.add_argument('--checkpoint', type=Path, default=ROOT.parent / 'checkpoints/depth_pro.pt')
     parser.add_argument('--depth-pro-repo', type=Path, default=ROOT / 'third_party/ml-depth-pro')
     parser.add_argument('--depth-cache', type=Path, help='Optional verified neural cache; never imports previous poses or ROIs')
     parser.add_argument('--depth-views', choices=['all_five', 'original_flip', 'original'], default=None,

@@ -44,7 +44,7 @@ class GroupedPatchRuntime:
 
     def forward(self,patches):
         import torch
-        from src.depth_pro_token_budget import FineTokenBudget,pool_token_grid,_combine
+        from thu_vien.depth_pro_token_budget import FineTokenBudget,pool_token_grid,_combine
         patch=self.patch;encoder=self.model.encoder
         if not self.enabled:return self.original(patches)
         budget=patch._fine_token_budget

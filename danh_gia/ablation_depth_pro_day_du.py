@@ -4,12 +4,12 @@ run_camera_origin_fast_cpu_v2.py. Accuracy experiment only: the full map is comp
 reused for that image's sets, so no timing here is a latency claim. No camera reference is read.
 Cần checkpoint gốc của Apple: checkpoints/depth_pro.pt (tải từ https://ml-site.cdn-apple.com/models/depth-pro/depth_pro.pt)
 hoặc đặt biến môi trường DEPTH_PRO_CHECKPOINT. Cần khoảng 8 GiB RAM; khoảng 65 s mỗi ảnh trên laptop.
-Chạy từ thư mục Code: python tools/ablation_depth_pro_day_du.py ket_qua_moi/depth_pro_day_du du_lieu/solver_inputs/*.json
-Sau đó: python tools/ablation_cac_buoc.py ket_qua_moi/depth_pro_day_du ket_qua_moi/fullfp32_frozen.json
-        python tools/danh_gia_ablation.py ket_qua_moi/fullfp32_frozen.json ket_qua_moi/fullfp32_eval.json"""
+Chạy từ thư mục Code: python danh_gia/ablation_depth_pro_day_du.py ket_qua_moi/depth_pro_day_du du_lieu/solver_inputs/*.json
+Sau đó: python danh_gia/ablation_cac_buoc.py ket_qua_moi/depth_pro_day_du ket_qua_moi/fullfp32_frozen.json
+        python danh_gia/danh_gia_ablation.py ket_qua_moi/fullfp32_frozen.json ket_qua_moi/fullfp32_eval.json"""
 from pathlib import Path
 import os, sys, time
-ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
+ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / 'ma_nguon'))
 THREADS = 8
 
 
@@ -22,9 +22,9 @@ def main():
     torch.set_num_threads(THREADS); torch.set_num_interop_threads(1)
     import run_autonomous as app
     from run_camera_origin_checked import resolve_image
-    from src.fast_request_session import SessionSourceDigest, preload_request_modules
-    from src.resident_request import run_request, oriented_size_without_decode
-    from src.depth_pro_full_fp32_ablation import FullFP32Pipeline
+    from thu_vien.fast_request_session import SessionSourceDigest, preload_request_modules
+    from thu_vien.resident_request import run_request, oriented_size_without_decode
+    from thu_vien.depth_pro_full_fp32_ablation import FullFP32Pipeline
     out.mkdir(parents=True, exist_ok=False); jobs = []
     for i, path in enumerate(configs):
         d = app.read(path); image = resolve_image(path, d, None)
@@ -41,12 +41,12 @@ def main():
         jobs.append({'config': config, 'image': image, 'landmarks': landmarks, 'focal': focal, 'size': size, 'folder': folder, 'name': path.stem})
     app.save(out / 'protocol_before_inference.json', {'experiment': 'ablation_full_fp32_depth_pro', 'image_sets': len(jobs),
         'depth_network': 'official Apple Depth Pro FP32 (third_party/ml-depth-pro, depth_pro.pt), 35 patches, 24 image-encoder blocks, no FOV head',
-        'geometry_and_selection': 'unchanged (src.resident_request.run_request, fast path)', 'focal': 'supplied, locked',
+        'geometry_and_selection': 'unchanged (thu_vien.resident_request.run_request, fast path)', 'focal': 'supplied, locked',
         'canonical_map_reused_for_sets_of_same_image': True, 'timing_is_not_a_latency_claim': True,
         'camera_reference_used': False, 'camera_height_input_m': None, 'cpu_threads': THREADS})
     session = SessionSourceDigest(app.digest); rows = []
     load = time.perf_counter()
-    pipe = FullFP32Pipeline(Path(os.environ.get('DEPTH_PRO_CHECKPOINT', ROOT / 'checkpoints/depth_pro.pt')), ROOT / 'third_party/ml-depth-pro', THREADS, jobs[0]['focal'], jobs[0]['size'])
+    pipe = FullFP32Pipeline(Path(os.environ.get('DEPTH_PRO_CHECKPOINT', ROOT / 'checkpoints/depth_pro.pt')), ROOT / 'ma_nguon/third_party/ml-depth-pro', THREADS, jobs[0]['focal'], jobs[0]['size'])
     load = time.perf_counter() - load; preload_request_modules()
     try:
         for job in jobs:

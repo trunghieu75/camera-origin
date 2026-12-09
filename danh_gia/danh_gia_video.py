@@ -1,14 +1,14 @@
 """Video t3d6/t4d6 with the checkerboard focal f=1699 px (03/12/2026): Camera-origin (frozen) vs P3P (same inputs:
 f only, centre principal point, no undistortion) and P3P with the full calibration (fx, fy, cx, cy, k1, k2) as a
 diagnostic of lens distortion. Reference camera position and H are read only here.
-Chạy từ thư mục Code: python tools/danh_gia_video.py <predictions_frozen_before_evaluation.json> <ket_qua.json>"""
+Chạy từ thư mục Code: python danh_gia/danh_gia_video.py <predictions_frozen_before_evaluation.json> <ket_qua.json>"""
 import json, math, sys, statistics as st
 from pathlib import Path
 import numpy as np, cv2
-P = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(P)); sys.path.insert(0, str(P / 'tools'))
+P = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(P / 'ma_nguon')); sys.path.insert(0, str(P / 'danh_gia'))
 import chay_p3p as p3p
-from src.geodesy import EnuFrame, gps_to_ecef, ecef_to_enu
-from src.camera_geometry import default_principal_point
+from thu_vien.geodesy import EnuFrame, gps_to_ecef, ecef_to_enu
+from thu_vien.camera_geometry import default_principal_point
 B = P / 'du_lieu/video_t3d6_t4d6'; PRED = Path(sys.argv[1]); OUT = Path(sys.argv[2])
 d = json.loads((B / 'dau_vao_video_t3d6_t4d6_20261203_f1699.json').read_text(encoding='utf-8')); cal = d['hieu_chuan_ban_co']
 ref = json.loads((B / 'tham_chieu_chi_de_danh_gia.json').read_text(encoding='utf-8'))

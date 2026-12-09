@@ -1,4 +1,4 @@
-"""Run the reference method (phuong_phap_tham_khao/google_colab (1).py, imported unmodified) on the 15-image / 120-triple set.
+"""Run the reference method (ma_nguon/phuong_phap_tham_khao/google_colab (1).py, imported unmodified) on the 15-image / 120-triple set.
 
 Stage A (depth): for each image, one full Depth Pro FP32 inference through the reference's own
 run_apple_depth_pro(); the median patch depth is sampled at every tree pixel of that image
@@ -15,13 +15,13 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-REF = ROOT / 'phuong_phap_tham_khao' / 'google_colab (1).py'
+REF = ROOT / 'ma_nguon' / 'phuong_phap_tham_khao' / 'google_colab (1).py'
 INP = ROOT / 'du_lieu'
 sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 
 def load_ref():
-    sys.path.insert(0, str(ROOT / 'third_party/ml-depth-pro/src'))
+    sys.path.insert(0, str(ROOT / 'ma_nguon/third_party/ml-depth-pro/src'))
     spec = importlib.util.spec_from_file_location('reference_nls', REF)
     m = importlib.util.module_from_spec(spec); sys.modules['reference_nls'] = m; spec.loader.exec_module(m)
     return m

@@ -22,7 +22,7 @@ def resolve_image(config_path,data,override):
 
 
 def main():
-    package=ROOT if (ROOT/'checkpoints/depth_pro_fast_fc2_int8.pt').is_file() else ROOT/'.package-short-path-20261029/CameraCPU'
+    package=ROOT.parent if (ROOT.parent/'checkpoints/depth_pro_fast_fc2_int8.pt').is_file() else ROOT/'.package-short-path-20261029/CameraCPU'
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config',type=Path,required=True)
     parser.add_argument('--image',type=Path)
@@ -43,8 +43,8 @@ def main():
     import numpy as np
     from PIL import Image,ImageOps
     import run_autonomous as app
-    from src.autonomous_geometry import geometry
-    from src.pose_acceptance import ground_landmark_side_check
+    from thu_vien.autonomous_geometry import geometry
+    from thu_vien.pose_acceptance import ground_landmark_side_check
     started=time.perf_counter();source=args.config.resolve();data=app.read(source)
     image=resolve_image(source,data,args.image)
     with Image.open(image) as im:
@@ -80,7 +80,7 @@ def main():
         app.save(out/'result.json',result);print(json.dumps(result,ensure_ascii=False,indent=2))
         return 0 if check['consistent'] else 2
     import torch
-    from src.depth_pro_locked_single_view import LockedSinglePipeline
+    from thu_vien.depth_pro_locked_single_view import LockedSinglePipeline
     torch.set_num_threads(args.threads);torch.set_num_interop_threads(1)
     pipeline=LockedSinglePipeline(args.checkpoint,args.team_package,args.threads,float(focal),reference)
     try:

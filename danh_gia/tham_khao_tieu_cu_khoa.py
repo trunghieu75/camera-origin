@@ -7,12 +7,12 @@ so the depth the reference would obtain with the locked focal is depth_saved * f
 (reference's unmodified solve_camera_position_gauss_newton) then receives the locked focal for its rays.
 Everything else (pixels, GPS, H_fixed read as the reference does) is unchanged. No new inference.
 Predictions are frozen and hashed before evaluation.
-Chạy từ thư mục Code: python tools/tham_khao_tieu_cu_khoa.py ket_qua_moi/tham_khao_tieu_cu_khoa
-rồi: python tools/danh_gia_120_bo.py ket_qua_moi/tham_khao_tieu_cu_khoa/predictions_frozen_before_evaluation.json danh_gia.json"""
+Chạy từ thư mục Code: python danh_gia/tham_khao_tieu_cu_khoa.py ket_qua_moi/tham_khao_tieu_cu_khoa
+rồi: python danh_gia/danh_gia_120_bo.py ket_qua_moi/tham_khao_tieu_cu_khoa/predictions_frozen_before_evaluation.json danh_gia.json"""
 import hashlib, json, sys, time
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / 'tools'))
+ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / 'danh_gia'))
 import chay_phuong_phap_tham_khao as base  # reuses load_ref / pix / INP exactly
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=False)

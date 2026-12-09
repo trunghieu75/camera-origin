@@ -6,8 +6,8 @@ import sys
 import time
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-SOURCES = ['run_camera_origin_oriented.py', 'src/oriented_camera_origin.py',
-           'src/oriented_origin_selection.py', 'src/rigid_registration.py', 'src/scale_calibration.py']
+SOURCES = ['run_camera_origin_oriented.py', 'thu_vien/oriented_camera_origin.py',
+           'thu_vien/oriented_origin_selection.py', 'thu_vien/rigid_registration.py', 'thu_vien/scale_calibration.py']
 
 
 def run_oriented_case(pipeline, config, image, out):
@@ -15,7 +15,7 @@ def run_oriented_case(pipeline, config, image, out):
     import numpy as np
     from PIL import Image, ImageOps
     import run_autonomous as app
-    from src.oriented_origin_selection import select_oriented_fallback
+    from thu_vien.oriented_origin_selection import select_oriented_fallback
     out = Path(out); out.mkdir(parents=True, exist_ok=False)
     source_hashes = {p: app.digest(ROOT/p) for p in SOURCES}
     data = app.read(config)
@@ -41,7 +41,7 @@ def run_oriented_case(pipeline, config, image, out):
         assert result['selected_result'] == baseline['selected_result']
     result.update(neural_inference_performed=True, depth_backend='Apple Depth Pro',
                   focal_px=focal, input_resolution_wh=list(size),
-                  WNLS_geometry_modules_imported=sorted(n for n in sys.modules if n.startswith('src.wnls')))
+                  WNLS_geometry_modules_imported=sorted(n for n in sys.modules if n.startswith('thu_vien.wnls')))
     assert not result['WNLS_geometry_modules_imported']
     assert all(app.digest(ROOT/p) == h for p, h in source_hashes.items())
     timing = {'original_pipeline_timing': base_record['timing'],
@@ -55,7 +55,7 @@ def run_oriented_case(pipeline, config, image, out):
 
 
 def main():
-    package = ROOT if (ROOT/'checkpoints/depth_pro_fast_fc2_int8.pt').is_file() else ROOT/'.package-short-path-20261029/CameraCPU'
+    package = ROOT.parent if (ROOT.parent/'checkpoints/depth_pro_fast_fc2_int8.pt').is_file() else ROOT/'.package-short-path-20261029/CameraCPU'
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, required=True)
     parser.add_argument('--image', type=Path)
@@ -78,8 +78,8 @@ def main():
     from PIL import Image, ImageOps
     import run_autonomous as app
     from run_camera_origin_checked import resolve_image
-    from src.autonomous_geometry import geometry
-    from src.depth_pro_locked_single_view import LockedSinglePipeline
+    from thu_vien.autonomous_geometry import geometry
+    from thu_vien.depth_pro_locked_single_view import LockedSinglePipeline
     data = app.read(args.config)
     image = resolve_image(args.config.resolve(), data, args.image)
     with Image.open(image) as im:

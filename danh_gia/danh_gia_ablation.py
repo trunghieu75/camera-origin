@@ -1,5 +1,5 @@
-"""Evaluate frozen ablation predictions (after freezing). Same ENU/GT/percentile rules as tools/danh_gia_120_bo.py.
-Chạy từ thư mục Code: python tools/danh_gia_ablation.py <frozen.json> <out.json> [tên bậc ...]"""
+"""Evaluate frozen ablation predictions (after freezing). Same ENU/GT/percentile rules as danh_gia/danh_gia_120_bo.py.
+Chạy từ thư mục Code: python danh_gia/danh_gia_ablation.py <frozen.json> <out.json> [tên bậc ...]"""
 import hashlib, json, math, sys
 from pathlib import Path
 

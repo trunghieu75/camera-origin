@@ -23,7 +23,7 @@ class DepthPrefetch:
     # ---- prefetch (worker thread)
     def _compute(self, job):
         import torch
-        import src.depth_pro_fast_cut as fc
+        import thu_vien.depth_pro_fast_cut as fc
         from .depth_pro_compact_planning import compact_depth_support
         started = time.perf_counter()
         runtime = self.pipe.runtime; core = sys.modules['google_colab_v3']
@@ -46,7 +46,7 @@ class DepthPrefetch:
 
     # ---- request side
     def __enter__(self):
-        import src.depth_pro_fast_cut as fc
+        import thu_vien.depth_pro_fast_cut as fc
         runtime = self.pipe.runtime; core = sys.modules['google_colab_v3']
         self.pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix='depth-prefetch')
         self.prev = vars(runtime).get('infer'); inner = runtime.infer

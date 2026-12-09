@@ -21,10 +21,10 @@ def oriented_size_without_decode(image):
 
 def run_request(pipe,job,folder,mode,session_digest=None,write_research_files=True):
     import run_autonomous as app
-    from src.depth_pro_query_values import QueryValueMap
-    from src.guarded_origin_pipeline import run_guarded_case
-    from src.team_v3_range_calibration import compensate_query_geometry
-    from src.v3_quality_selection import select_v3_by_quality
+    from thu_vien.depth_pro_query_values import QueryValueMap
+    from thu_vien.guarded_origin_pipeline import run_guarded_case
+    from thu_vien.team_v3_range_calibration import compensate_query_geometry
+    from thu_vien.v3_quality_selection import select_v3_by_quality
     if mode not in ('legacy','fast'):raise ValueError('mode must be legacy or fast')
     f,size,landmarks=job['focal'],tuple(job['size']),job['landmarks'];folder=Path(folder)
     pipe.focal_px=f;pipe.reference_size=size;pipe.runtime.focal_reference=f;pipe.runtime.reference_size=size
@@ -32,8 +32,8 @@ def run_request(pipe,job,folder,mode,session_digest=None,write_research_files=Tr
     stages={};size_check=None
     with ExitStack() as stack:
         if mode=='fast':
-            from src.fast_request_geometry import FastGeometryContext
-            from src.fast_request_session import OrientedSizeOnly
+            from thu_vien.fast_request_geometry import FastGeometryContext
+            from thu_vien.fast_request_session import OrientedSizeOnly
             sizes=stack.enter_context(OrientedSizeOnly());stack.enter_context(FastGeometryContext())
             app.digest=pipe.guard.original_digest=pipe.original_digest=session_digest
         try:

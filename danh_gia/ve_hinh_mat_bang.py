@@ -15,7 +15,7 @@ CODE, OUT = Path(sys.argv[1]), Path(sys.argv[2]); OUT.mkdir(parents=True, exist_
 PAPER = len(sys.argv) > 4
 SIZE = (float(sys.argv[3]) / 2.54, float(sys.argv[4]) / 2.54) if PAPER else (6.3, 4.6)
 FS = 7 if PAPER else 9
-src = (CODE / 'tools/danh_gia_120_bo.py').read_text(encoding='utf-8')  # reuse the evaluator's WGS84->ENU exactly
+src = (CODE / 'danh_gia/danh_gia_120_bo.py').read_text(encoding='utf-8')  # reuse the evaluator's WGS84->ENU exactly
 ev = type('ev', (), {})(); ns = {'math': __import__('math')}
 exec(src[src.index('A, F ='):src.index('return e, n') + len('return e, n')], ns)
 ev.enu = ns['enu']

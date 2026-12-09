@@ -13,16 +13,16 @@ Stages (cumulative, in pipeline order):
   d_guarded      c + gated depth-refinement candidate (select_guarded_origin) = saved pipeline/result.json
   e_full         d + cosine-law range compensation with quality gate (V3) = saved result.json (paper)
 Chạy từ thư mục Code, trên thư mục kết quả của chay_camera_origin.py (cần các file trung gian của từng bộ):
-  python tools/ablation_cac_buoc.py ket_qua_moi/120_bo ket_qua_moi/ablation_frozen.json
-  python tools/danh_gia_ablation.py ket_qua_moi/ablation_frozen.json ket_qua_moi/ablation_eval.json"""
+  python danh_gia/ablation_cac_buoc.py ket_qua_moi/120_bo ket_qua_moi/ablation_frozen.json
+  python danh_gia/danh_gia_ablation.py ket_qua_moi/ablation_frozen.json ket_qua_moi/ablation_eval.json"""
 import hashlib, json, sys
 from pathlib import Path
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
-from src.low_confidence_origin_selection import select_low_confidence_origin
-from src.guarded_origin_selection import select_guarded_origin
-from src.v3_quality_selection import select_v3_by_quality
+ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / 'ma_nguon'))
+from thu_vien.low_confidence_origin_selection import select_low_confidence_origin
+from thu_vien.guarded_origin_selection import select_guarded_origin
+from thu_vien.v3_quality_selection import select_v3_by_quality
 
 run, out = Path(sys.argv[1]), Path(sys.argv[2])
 assert not out.exists()

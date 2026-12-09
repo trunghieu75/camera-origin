@@ -69,7 +69,7 @@ def rank_below_two(centered):
 
 class FastBatchedGeometry(ga.BatchedGeometry):
     """Same results as BatchedGeometry.solve; cheaper guards and sample stacking."""
-    # Huber scale loop; src/native_huber.NativeHuber swaps in the bit-identical C loop (20/11/2026).
+    # Huber scale loop; thu_vien/native_huber.NativeHuber swaps in the bit-identical C loop (20/11/2026).
     huber=staticmethod(_numpy_huber)
     def __init__(self,principal_point,world):
         super().__init__(principal_point,world);self._stacked={}

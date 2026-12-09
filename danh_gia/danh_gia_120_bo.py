@@ -1,6 +1,6 @@
 """Đánh giá dự đoán Camera-origin đã cố định so với vị trí camera tham chiếu.
 
-python tools/danh_gia_120_bo.py <predictions_frozen_before_evaluation.json> [ket_qua_danh_gia.json]
+python danh_gia/danh_gia_120_bo.py <predictions_frozen_before_evaluation.json> [ket_qua_danh_gia.json]
 
 Mã băm của file dự đoán được ghi lại trước khi đọc dữ liệu tham chiếu (du_lieu/original_json).
 Sai số ngang: khoảng cách E/N trong hệ ENU gốc tại cây thứ nhất của bộ.

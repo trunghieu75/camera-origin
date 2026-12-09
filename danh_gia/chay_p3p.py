@@ -6,9 +6,9 @@ méo ống kính bằng 0. OpenCV solveP3P (cờ SOLVEPNP_P3P, thuật toán Gao
   2) trục lên của ảnh có thành phần Up thế giới dương (-R[1,2] > 0); không phải roll = 0;
   3) trong các nghiệm còn lại, chọn sai số chiếu lại nhỏ nhất.
 Không nhập chiều cao camera, không đọc GPS camera. Bộ không còn nghiệm được ghi pose_accepted = False.
-Đầu ra cùng định dạng với predictions_frozen_before_evaluation.json, nên đánh giá bằng tools/danh_gia_120_bo.py.
+Đầu ra cùng định dạng với predictions_frozen_before_evaluation.json, nên đánh giá bằng danh_gia/danh_gia_120_bo.py.
 
-Chạy từ thư mục Code: python tools/chay_p3p.py ket_qua_moi/p3p_predictions.json
+Chạy từ thư mục Code: python danh_gia/chay_p3p.py ket_qua_moi/p3p_predictions.json
 """
 import hashlib, json, sys
 from pathlib import Path
@@ -16,9 +16,9 @@ import numpy as np
 import cv2
 from PIL import Image, ImageOps
 
-ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
-from src.geodesy import EnuFrame, gps_to_ecef, ecef_to_enu
-from src.camera_geometry import default_principal_point
+ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / 'ma_nguon'))
+from thu_vien.geodesy import EnuFrame, gps_to_ecef, ecef_to_enu
+from thu_vien.camera_geometry import default_principal_point
 try:
     import pillow_heif; pillow_heif.register_heif_opener()
 except ImportError:

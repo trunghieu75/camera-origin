@@ -3,7 +3,7 @@ Set level: Wilcoxon signed-rank on per-set differences (sets share images, so p-
 Image level: per-image mean difference, Wilcoxon on 15 images, and a cluster bootstrap over images
 (resample the 15 images with replacement, 20000 draws, seed fixed) for the mean per-set difference.
 All inputs are evaluation files written after freezing; nothing here feeds back into any solver.
-Chạy từ thư mục Code: python tools/kiem_dinh_cap.py ket_qua_moi/kiem_dinh_cap.json"""
+Chạy từ thư mục Code: python danh_gia/kiem_dinh_cap.py ket_qua_moi/kiem_dinh_cap.json"""
 import json, sys
 import numpy as np
 from itertools import product

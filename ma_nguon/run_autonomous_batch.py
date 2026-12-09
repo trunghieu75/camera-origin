@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import time
 from run_autonomous import ROOT, read, save, run, digest
-from src.depth_pro_session import DepthProCpuSession
+from thu_vien.depth_pro_session import DepthProCpuSession
 
 
 def load_jobs(path):
@@ -37,7 +37,7 @@ def job_arguments(job,out,threads,skip_evaluation=False,late_token_pool=False,op
     if depth_views not in ('original', 'original_flip'):
         raise ValueError('Resident CPU batch supports original or original_flip views')
     return Namespace(config=job['config'],image=job.get('image'),outputs=out,
-        device='cpu',checkpoint=ROOT/'checkpoints/depth_pro.pt',
+        device='cpu',checkpoint=ROOT.parent/'checkpoints/depth_pro.pt',
         depth_pro_repo=ROOT/'third_party/ml-depth-pro',depth_cache=None,
         depth_views=depth_views,cpu_fast=True,cpu_fast_load=True,cpu_stream_load=False,
         cpu_threads=threads,cpu_patch_batch_size=None,cpu_channels_last=False,

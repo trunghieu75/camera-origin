@@ -13,7 +13,7 @@ class PatchCap:
         self.cap = cap; self.saved = None; self.calls = 0
 
     def __enter__(self):
-        import src.depth_pro_fast_cut as fc
+        import thu_vien.depth_pro_fast_cut as fc
         self.saved = fc.fast_cut_patch_ids; cap = self.cap
         def ids(core, pixels, size):
             points = np.asarray(pixels, float); width, height = size
@@ -26,5 +26,5 @@ class PatchCap:
         return self
 
     def __exit__(self, *exc):
-        import src.depth_pro_fast_cut as fc
+        import thu_vien.depth_pro_fast_cut as fc
         fc.fast_cut_patch_ids = self.saved

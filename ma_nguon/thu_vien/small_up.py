@@ -17,7 +17,7 @@ class SmallUp:
         self.max_dimension = max_dimension; self.calls = 0; self.reduced = 0
 
     def protocol_for(self, size):
-        from src.automatic_image_vertical import AutomaticVerticalProtocol
+        from thu_vien.automatic_image_vertical import AutomaticVerticalProtocol
         base = AutomaticVerticalProtocol(); long_side = max(size)
         old = min(base.max_image_dimension, long_side); new = min(self.max_dimension, long_side)
         if new >= old: return base
