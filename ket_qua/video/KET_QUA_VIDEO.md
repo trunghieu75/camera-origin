@@ -6,7 +6,7 @@ Phương pháp chỉ dùng ảnh và mạng AI; không dùng cảm biến của 
 ## Cập nhật 09/12/2026: chạy trên Raspberry Pi 5
 
 - Chạy đúng gói này (bản GitHub, commit `295ebea`) trên Raspberry Pi 5 RAM 4 GB, Python 3.12 / PyTorch 2.8.0+cpu, cùng checkpoint INT8 (SHA-256 `f37ceb06…2259`) và cùng đầu vào f = 1699 px.
-- Lệnh: `python chay_camera_origin.py --outputs ket_qua_moi/video_pi5 --configs du_lieu/video_t3d6_t4d6/solver_inputs/*.json`. Chấm điểm bằng `tools/danh_gia_video.py`.
+- Lệnh: `python chay_camera_origin.py --outputs ket_qua_moi/video_pi5 --configs du_lieu/video_t3d6_t4d6/solver_inputs/*.json`. Chấm điểm bằng `danh_gia/danh_gia_video.py`.
 - Kết quả: `camera_origin_f1699_pi5_predictions_frozen_before_evaluation.json`, `danh_gia_f1699_pi5.json`, log `chay_pi5_20261209.log`.
 
 | Khung | CO ngang Pi 5 | CO Up Pi 5 | CO ngang laptop | Lệch Pi–laptop (ngang) |
@@ -68,7 +68,7 @@ Mã: `tools/video_f1699_eval_20261203.py`. Kết quả: `co_f1699/`, `danh_gia_f
   - **f = 1643 px**: nhóm ước lượng sau khi f1456 cho sai số lớn. Chỉ dùng để chẩn đoán, không công bằng nếu đem ra để khẳng định độ chính xác.
 - Vị trí camera tham chiếu là điểm chấm trên Google Maps (21,004233; 105,842989). Chiều cao H = 13 m (tầng 3) và 17,5 m (tầng 4) do nhóm tự đo. Cả hai chỉ được đọc sau khi đã lưu dự đoán.
 - Camera-origin: đúng pipeline trong bài (`run_camera_origin_fast_cpu_v2.py`), chạy trên laptop với Python 3.9 / PyTorch 2.8. Không nhập chiều cao, không dùng GPS camera.
-- P3P: `tools/chay_p3p.py` của gói, cùng quy tắc chọn nghiệm như trong bài.
+- P3P: `danh_gia/chay_p3p.py` của gói, cùng quy tắc chọn nghiệm như trong bài.
 
 ## Kết quả (sai số ngang, m)
 
